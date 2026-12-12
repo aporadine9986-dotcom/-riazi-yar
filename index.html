@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<title>ریاضی‌یار دهم | آموزش ریاضی دهم تجربی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b1220;--panel:#111c2d;--panel2:#172438;--line:#26364d;--text:#edf3fb;--muted:#9aabc0;--green:#16a879;--green2:#0d8f68;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif}.app-shell{min-height:100vh;display:flex}.sidebar{width:278px;background:#0e1828;border-left:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;flex-shrink:0}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 24px}.brand-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#1bb98b,#087c64);display:grid;place-items:center;font-size:27px;font-weight:800}.brand b{display:block;font-size:16px}.brand small,.top-title small{color:var(--muted);font-size:11px}.new-chat{width:100%;padding:12px;border:1px solid #2b4158;border-radius:12px;background:#142338;color:white;font:inherit;text-align:right;cursor:pointer}.nav-caption{font-size:11px;color:#72849b;margin:26px 10px 10px}.sidebar nav{display:grid;gap:5px}.nav-item{border:0;background:transparent;color:#b6c4d5;padding:12px 13px;border-radius:10px;text-align:right;font:inherit;cursor:pointer;display:flex;align-items:center;gap:12px}.nav-item span{width:22px;text-align:center;font-size:18px;color:#7f9bb6}.nav-item.active,.nav-item:hover{background:#1a2b40;color:white}.nav-item.active span{color:#39d6a5}.sidebar-bottom{margin-top:auto}.mini-card{display:flex;gap:10px;align-items:center;background:#142338;border:1px solid var(--line);padding:12px;border-radius:12px}.mini-card b,.mini-card small{display:block}.mini-card b{font-size:12px}.mini-card small{font-size:10px;color:var(--muted)}.pulse{width:9px;height:9px;background:#2ed49d;border-radius:50%;box-shadow:0 0 0 5px #2ed49d20}.credit{text-align:center;color:#8495aa;font-size:11px;line-height:1.9;margin:18px 0 0}.credit b{color:#dce8f6}.main{flex:1;min-width:0;max-width:1600px;margin:auto;display:flex;flex-direction:column;min-height:100vh}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 34px;gap:15px}.top-title b,.top-title small{display:block}.top-title b{font-size:14px}.profile{margin-right:auto;border:0;background:#20334b;color:#c7f5e7;width:36px;height:36px;border-radius:50%;font:700 16px Vazirmatn}.icon-btn{display:none}.page{display:none;padding:38px clamp(18px,5vw,76px) 28px;flex:1}.page.active{display:block}.welcome{text-align:center;padding:38px 10px 26px}.eyebrow{color:#39d6a5;font-size:12px;font-weight:700}.welcome h1,.page-heading h1{font-size:clamp(25px,4vw,36px);margin:10px 0}.welcome p,.page-heading p{color:var(--muted);font-size:14px;line-height:2;margin:0}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;max-width:850px;margin:0 auto 25px}.quick{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px;text-align:right;color:var(--text);font:inherit;cursor:pointer}.quick span{display:block;color:#39d6a5;font-size:25px;margin-bottom:10px}.quick b,.quick small{display:block}.quick b{font-size:13px}.quick small{color:var(--muted);font-size:11px;margin-top:4px}.chat-area{max-width:850px;margin:0 auto;min-height:110px}.assistant-msg{display:flex;gap:11px;align-items:flex-start}.avatar{background:#137e65;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:20px;flex-shrink:0}.bubble{background:#142237;border:1px solid var(--line);padding:14px 17px;border-radius:4px 15px 15px 15px;max-width:760px;font-size:13px;line-height:2}.bubble p{margin:5px 0 0;color:#c4d0df}.user-msg{display:flex;justify-content:flex-start;margin:14px 0}.user-msg .bubble{background:#123b35;border-color:#1a6756}.composer-wrap{max-width:850px;margin:15px auto 0}.composer{display:flex;align-items:flex-end;gap:8px;padding:9px 11px;background:#142237;border:1px solid #34465c;border-radius:17px}.composer textarea{resize:none;flex:1;background:transparent;border:0;outline:0;color:white;font:13px/1.8 Vazirmatn;max-height:120px;padding:7px}.composer textarea::placeholder{color:#8294a9}.attach,.mic,.send{border:0;cursor:pointer;width:37px;height:37px;border-radius:11px;display:grid;place-items:center;font-size:18px}.attach,.mic{background:#20334a;color:#c5d4e5}.send{background:var(--green);color:white}.hint{text-align:center;color:#73869d;font-size:10px;margin:9px}.attachment-preview img{max-width:110px;max-height:85px;border-radius:9px;margin:0 0 8px}.page-heading{margin-bottom:24px}.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.chapter-card,.panel,.game-card,.resource-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px}.chapter-card{display:flex;gap:14px;align-items:center;cursor:pointer}.chapter-num{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#173e39;color:#50e0b0;font-size:20px;font-weight:800;flex-shrink:0}.chapter-card b{display:block;font-size:14px}.chapter-card small{color:var(--muted);font-size:11px}.chapter-card .arrow{margin-right:auto;color:#7c92a9}.notice{background:#2b271b;border:1px solid #5b4b28;color:#e5d7ad;border-radius:12px;padding:13px 15px;font-size:11px;line-height:2;margin-top:18px}.filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.filter-row button,.exam-tabs button{background:#17263a;color:#bdcadd;border:1px solid var(--line);border-radius:10px;padding:9px 14px;font:12px Vazirmatn;cursor:pointer}.filter-row button.selected,.exam-tabs button.selected{background:#145e4b;border-color:#1b9874;color:white}.panel h3{margin:0 0 8px}.panel p{color:#b7c6d7;font-size:12px;line-height:2}.empty-state{text-align:center;padding:30px;color:#788ca4;border-top:1px solid var(--line);font-size:12px;margin-top:12px}.game-card{max-width:650px;margin:0 auto;padding:24px}.game-top{display:flex;justify-content:space-between;align-items:center}.tag{font-size:10px;background:#174b3e;color:#71e5bd;padding:5px 10px;border-radius:30px}.score{font-size:12px;color:var(--muted)}.score b{color:#52dcb0}.question-no{color:#8195aa;font-size:11px;margin-top:25px}.game-card h2{font-size:18px;line-height:1.9}.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.answers button{padding:12px;background:#1a2b41;border:1px solid #31445c;color:white;border-radius:10px;font:13px Vazirmatn;cursor:pointer}.answers button:disabled{opacity:.8}.answers button.correct{border-color:#2bc18e;background:#124333}.answers button.wrong{border-color:#d87979;background:#492a31}.game-feedback{min-height:32px;font-size:12px;margin:10px 0;color:#69dfb7}.primary-btn{background:var(--green);border:0;color:white;border-radius:10px;padding:10px 22px;font:13px Vazirmatn;cursor:pointer}.primary-btn:disabled{opacity:.4;cursor:not-allowed}.exam-tabs{display:flex;gap:8px;margin:16px 0}.exam-paper{background:#f8fafc;color:#17212d;border-radius:8px;padding:20px;max-width:900px;margin:0 auto;font-size:12px;box-shadow:0 12px 30px #0002}.paper-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:2px solid #8ca0b5;padding-bottom:14px;margin-bottom:12px}.paper-head b{font-size:14px}table{width:100%;border-collapse:collapse}th,td{border:1px solid #aab7c4;padding:12px;text-align:right;line-height:2}th{background:#dce5ee}th:first-child,td:first-child,th:last-child,td:last-child{text-align:center;width:60px}.paper-foot{text-align:center;border-top:1px solid #ccd4dd;padding-top:13px;margin-top:18px;font-size:10px;color:#566575}.resource-card{display:flex;gap:15px;align-items:center;margin-bottom:12px}.resource-icon{width:52px;height:52px;border-radius:13px;background:#174c43;color:#66e3bd;display:grid;place-items:center;font-weight:800}.resource-card b{font-size:14px}.resource-card p,.resource-card small{display:block;margin:4px 0;color:var(--muted);font-size:11px;line-height:1.9}footer{border-top:1px solid var(--line);padding:17px 30px;color:#8495aa;font-size:10px;display:flex;justify-content:space-between;gap:10px}.overlay{display:none}
+@media(max-width:800px){.sidebar{position:fixed;z-index:20;right:0;top:0;bottom:0;width:min(290px,85vw);transform:translateX(105%);transition:.25s;box-shadow:-20px 0 50px #0005}.sidebar.open{transform:translateX(0)}.overlay.show{display:block;position:fixed;inset:0;background:#0009;z-index:15}.icon-btn{display:grid;place-items:center;background:#1a2b40;color:white;border:0;border-radius:10px;width:39px;height:39px;font-size:18px}.topbar{height:65px;padding:0 16px}.page{padding:25px 16px}.welcome{padding:25px 5px 18px}.quick-grid{gap:8px}.quick{padding:12px}.quick b{font-size:11px}.quick small{font-size:9px}.chapter-grid{grid-template-columns:1fr}.exam-paper{padding:12px;overflow-x:auto}footer{padding:14px 16px;flex-direction:column} }
+@media(max-width:430px){.quick-grid{grid-template-columns:1fr}.quick{display:flex;align-items:center;gap:12px;text-align:right}.quick span{margin:0;font-size:22px}.quick small{margin-right:auto}.answers{grid-template-columns:1fr}.composer{gap:5px;padding:7px}.attach,.mic,.send{width:33px;height:33px}.top-title b{font-size:12px}}
+
+
+body.light{--bg:#f3f6fa;--panel:#ffffff;--panel2:#edf2f7;--line:#d7e0ea;--text:#172334;--muted:#607086}
+body.light .sidebar{background:#e8eef5}
+body.light .new-chat,body.light .mini-card,body.light .composer,body.light .bubble,body.light .composer textarea{background:#fff;color:#172334}
+body.light .nav-item{color:#40536a}
+body.light .nav-item.active,body.light .nav-item:hover{background:#d6e3ef;color:#142337}
+body.light .topbar{background:#f8fafc}
+body.light .answers button{background:#edf3f8;color:#172334}
+body.light .filter-row button,body.light .exam-tabs button{background:#edf3f8;color:#263b52}
+body.light .filter-row button.selected,body.light .exam-tabs button.selected{background:#145e4b;color:white}
+body.light .composer textarea::placeholder{color:#718096}
+.lives{color:#ef6b7b;letter-spacing:3px;font-size:16px}.bar{height:6px;background:var(--line);border-radius:9px;margin:16px 0 0;overflow:hidden}.bar i{display:block;height:100%;width:100%;background:#e0b341}#gStart p{line-height:2;color:var(--muted);font-size:12px}.game-card .filter-row{margin-top:0}.answers button bdi{unicode-bidi:isolate}
+.tq{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px;margin-bottom:12px}.tq h4{margin:0 0 12px;font-size:14px;line-height:2;font-weight:600}.tq .answers{grid-template-columns:repeat(2,1fr)}.tq .game-feedback{margin:10px 0 0}@media(max-width:430px){.tq .answers{grid-template-columns:1fr}}
+.exam-paper .bc{width:60px;text-align:center}.exam-paper .ans-col{display:none}.exam-paper.show-ans .ans-col{display:table-cell;text-align:right;width:34%;background:#e8f7f0;color:#0b5d44}.exam-paper td.ans-col{line-height:2}
+.sol details{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}.sol summary{cursor:pointer;font-size:13px;line-height:2;font-weight:600}.sol .body{font-size:12.5px;line-height:2.2;color:var(--muted);margin-top:8px}.sol .body b{color:var(--text)}.sol h4{margin:22px 0 6px;font-size:14px;color:#39d6a5}
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">∑</div><div><b>ریاضی‌یار دهم</b><small>همراه یادگیری ریاضی</small></div></div>
+    <button class="new-chat" data-page="ai">＋ گفت‌وگوی جدید</button>
+    <div class="nav-caption">بخش‌های آموزشی</div>
+    <nav>
+      <button class="nav-item active" data-page="ai"><span>✦</span> هوش مصنوعی ریاضی</button>
+      <button class="nav-item" data-page="notes"><span>▤</span> جزوه‌های فصل‌به‌فصل</button>
+      <button class="nav-item" data-page="solutions"><span>✎</span> تمرین‌های کتاب</button>
+      <button class="nav-item" data-page="games"><span>♟</span> بازی و چالش</button>
+      <button class="nav-item" data-page="tests"><span>☑</span> سوالات تستی</button>
+      <button class="nav-item" data-page="exams"><span>▦</span> آزمون‌های امتحانی</button>
+      <button class="nav-item" data-page="reference"><span>▧</span> فایل جزوه و منابع</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="mini-card"><span class="pulse"></span><div><b>نسخه آموزشی</b><small>قابل استفاده در گوشی و رایانه</small></div></div>
+      <div class="credit">طراحی شده توسط<br><b>ابوالفضل پورادینه</b><br>دهم تجربی · مدرسه اولیا</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+      <button class="icon-btn" id="themeBtn" aria-label="تغییر حالت روشن و تاریک" title="تغییر حالت روشن/تاریک" style="display:grid">☾</button><div class="top-title"><b id="topTitle">هوش مصنوعی ریاضی</b><small>ریاضی دهم تجربی</small></div>
+      <button class="profile" title="پروفایل">ا</button>
+    </header>
+    <section class="page active" id="page-ai">
+      <div class="welcome">
+        <div class="eyebrow">دستیار یادگیری ریاضی دهم</div>
+        <h1>سلام! از کجا شروع کنیم؟</h1>
+        <p>سؤالت را بنویس، عکس تمرین را انتخاب کن یا با میکروفون صحبت کن.</p>
+      </div>
+      <div class="quick-grid">
+        <button class="quick" data-prompt="مجموعه‌ها را با مثال ساده توضیح بده."><span>∈</span><b>آموزش یک مبحث</b><small>مفهومی و مرحله‌به‌مرحله</small></button>
+        <button class="quick" data-prompt="یک تمرین ریاضی دهم را مرحله‌به‌مرحله حل کن."><span>√</span><b>حل تمرین</b><small>با توضیح مراحل</small></button>
+        <button class="quick" data-prompt="از من یک سؤال امتحانی ریاضی دهم بپرس."><span>?</span><b>آمادگی امتحان</b><small>تمرین و مرور</small></button>
+      </div>
+      <div class="chat-area" id="chatArea">
+        <div class="assistant-msg"><div class="avatar">∑</div><div class="bubble"><b>ریاضی‌یار</b><p>من محیط آموزشی ریاضی دهم هستم. برای شروع یک سؤال بنویس. توجه کن که پاسخ‌گویی هوشمند آنلاین پس از اتصال امن به سرویس هوش مصنوعی فعال می‌شود؛ این نسخه، رابط و امکانات ورودی را آماده کرده است.</p></div></div>
+      </div>
+      <div class="composer-wrap">
+        <div class="attachment-preview" id="attachmentPreview"></div>
+        <div class="composer">
+          <label class="attach" title="انتخاب عکس">＋<input type="file" id="imageInput" accept="image/*" hidden></label>
+          <textarea id="promptInput" rows="1" placeholder="سؤالت را درباره ریاضی دهم بپرس..."></textarea>
+          <button class="mic" id="micBtn" title="گفتار به متن">🎙</button>
+          <button class="send" id="sendBtn" title="ارسال">➤</button>
+        </div>
+        <div class="hint">پاسخ‌های این نسخه نمایشی هستند؛ برای هوش مصنوعی واقعی باید API امن در سرور متصل شود.</div>
+      </div>
+    </section>
+
+    <section class="page" id="page-notes">
+      <div class="page-heading"><div class="eyebrow">یادگیری منظم</div><h1>جزوه‌های فصل‌به‌فصل</h1><p>فهرست فصل‌های ریاضی دهم تجربی. محتوای جزوه نهایی باید با صفحات فایل ارسالی تطبیق و تکمیل شود.</p></div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+      <div class="notice">فایل «فرمول بیست ریاضی دهم» به‌صورت اسکن تصویری دریافت شده و متن آن به‌طور کامل قابل استخراج نبود؛ بنابراین این نسخه، فهرست و ساختار فصل‌ها را آماده کرده و از ادعای انتقال کامل همه نکات خودداری می‌کند.</div>
+    </section>
+
+    <section class="page" id="page-solutions">
+      <div class="page-heading"><div class="eyebrow">تمرین و تسلط</div><h1>تمرین‌های کتاب</h1><p>فصل را انتخاب کن تا بخش تمرین‌ها و پاسخ‌های تشریحی در همین قسمت سازمان‌دهی شود.</p></div>
+      <div class="filter-row" id="solutionFilters"></div>
+      <div class="panel" id="solutionPanel"><h3>تمرین‌های فصل اول</h3><p>برای قرار دادن پاسخ دقیق همه فعالیت‌ها و تمرین‌ها، لازم است صفحات خود کتاب درسی یا تصاویر واضح تمرین‌ها نیز به این پروژه افزوده شود. فایل فعلی، کتاب کار/کمک‌آموزشی اسکن‌شده است.</p><div class="empty-state">هنوز پاسخ تمرین مشخصی وارد نشده است.</div></div>
+    </section>
+
+    <section class="page" id="page-games">
+      <div class="page-heading"><div class="eyebrow">یادگیری با سرگرمی</div><h1>بازی و چالش ریاضی</h1><p>با پاسخ درست امتیاز بگیر و رکورد خودت را بهتر کن.</p></div>
+      <div class="game-card" id="game">
+        <div class="filter-row" id="gChapters"></div>
+        <div id="gStart"><h3 id="gTitle"></h3><p id="gInfo"></p><button class="primary-btn" id="gGo">شروع دور جدید</button></div>
+        <div id="gPlay" hidden>
+          <div class="game-top"><span class="lives" id="gLives"></span><span class="score">امتیاز: <b id="score">۰</b> · پشت‌سرهم: <b id="gStreak">۰</b></span></div>
+          <div class="bar"><i id="gBar"></i></div>
+          <div class="question-no" id="gameProgress"></div>
+          <h2 id="gameQuestion"></h2>
+          <div class="answers" id="gameAnswers"></div>
+          <div class="game-feedback" id="gameFeedback" aria-live="polite"></div>
+          <button class="primary-btn" id="nextQuestion" disabled>سؤال بعدی</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-tests">
+      <div class="page-heading"><div class="eyebrow">تمرین فصل‌به‌فصل</div><h1>سوالات تستی</h1><p>فصل را انتخاب کن و گزینهٔ درست را بزن. بعد از هر پاسخ، توضیح کوتاه نمایش داده می‌شود.</p></div>
+      <div class="filter-row" id="tChapters"></div>
+      <div class="score" id="tScore" style="margin:6px 0 14px"></div>
+      <div id="tList"></div>
+    </section>
+
+    <section class="page" id="page-exams">
+      <div class="page-heading"><div class="eyebrow">سنجش آموخته‌ها</div><h1>آزمون‌های امتحانی</h1><p>چیدمان برگه‌ها مطابق نمونه ارسالی: ردیف، سؤال و بارم هر بخش.</p></div>
+      <div class="exam-tabs"><button class="selected" data-exam="first">نوبت اول</button><button data-exam="second">نوبت دوم</button><button data-exam="chapter">فصل‌به‌فصل</button></div>
+      <div class="filter-row" id="exChips" hidden></div><div style="max-width:900px;margin:0 auto 12px"><button class="primary-btn" id="exAns">نمایش پاسخ‌ها</button></div>
+      <div class="exam-paper" id="examPaper">
+        <div class="paper-head"><b id="paperTitle">آزمون ریاضی دهم تجربی</b><span>نام و نام خانوادگی: ........................</span><span>مدت: ............</span></div>
+        <table><thead><tr><th>ردیف</th><th>سؤالات</th><th class="bc">بارم</th><th class="ans-col">پاسخ</th></tr></thead><tbody id="examRows"></tbody></table>
+        <div class="paper-foot">طراحی شده توسط ابوالفضل پورادینه دهم تجربی مدرسه اولیا</div>
+      </div>
+      <div class="notice">این برگه‌ها به سبک آزمون‌های مدرسه‌ای و با سؤال‌های تازه نوشته شده‌اند. پیش از استفادهٔ رسمی، دبیر درس پاسخ‌ها را بررسی کند.</div>
+    </section>
+
+    <section class="page" id="page-reference">
+      <div class="page-heading"><div class="eyebrow">منابع آموزشی</div><h1>فایل جزوه و منابع</h1><p>عنوان منبع آموزشی برای راهنمایی ثبت شده است؛ فایل کتاب به دلیل حق نشر در بسته عمومی قرار نگرفته است.</p></div>
+      <div class="resource-card"><div class="resource-icon">PDF</div><div><b>فرمول بیست ریاضی دهم</b><p>فایل PDF اسکن‌شده، ۱۷۱ صفحه</p><small>برای تهیه نسخه کامل، از فروشگاه یا ناشر مجاز اقدام کن.</small></div></div>
+      <div class="notice">این سایت فایل کتاب دارای حق نشر را بازنشر نمی‌کند. لطفاً نسخه قانونی را از ناشر یا فروشگاه معتبر تهیه کن.</div>
+      <div class="resource-card"><div class="resource-icon">✦</div><div><b>اعتبار طراحی</b><p>طراحی شده توسط ابوالفضل پورادینه دهم تجربی مدرسه اولیا</p></div></div>
+    </section>
+    <footer>ریاضی‌یار دهم <span>طراحی شده توسط ابوالفضل پورادینه دهم تجربی مدرسه اولیا</span></footer>
+  </main>
+</div>
+<div class="overlay" id="overlay"></div>
+<script>
+
+const themeBtn=document.querySelector('#themeBtn');
+if(themeBtn){
+ const savedTheme=localStorage.getItem('riazi10-theme');
+ if(savedTheme==='light')document.body.classList.add('light');
+ themeBtn.textContent=document.body.classList.contains('light')?'☀':'☾';
+ themeBtn.onclick=()=>{document.body.classList.toggle('light');const light=document.body.classList.contains('light');localStorage.setItem('riazi10-theme',light?'light':'dark');themeBtn.textContent=light?'☀':'☾'};
+}
+
+const chapters=[
+['مجموعه، الگو و دنباله','مجموعه‌ها، زیرمجموعه‌ها، بازه‌ها و دنباله‌ها'],
+['مثلثات','نسبت‌های مثلثاتی و کاربرد آن‌ها در مثلث قائم‌الزاویه'],
+['توان‌های گویا و عبارت‌های جبری','ریشه، توان گویا و ساده‌سازی عبارت‌های جبری'],
+['معادله‌ها و نامعادله‌ها','حل معادله و نامعادله و نمایش جواب‌ها'],
+['تابع','مفهوم تابع، دامنه، برد و نمودار'],
+['شمارش بدون شمردن','اصل جمع، اصل ضرب و روش‌های شمارش'],
+['آمار و احتمال','داده‌ها، شاخص‌های آماری و احتمال']
+];
+const $=s=>document.querySelector(s);
+const pages=['ai','notes','solutions','games','tests','exams','reference'];
+function showPage(name){pages.forEach(p=>$('#page-'+p).classList.toggle('active',p===name));document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.page===name));$('#topTitle').textContent=document.querySelector(`[data-page="${name}"]`)?.textContent.trim()||'ریاضی‌یار دهم';$('#sidebar').classList.remove('open');$('#overlay').classList.remove('show');}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+$('#menuBtn').onclick=()=>{$('#sidebar').classList.add('open');$('#overlay').classList.add('show')};$('#overlay').onclick=()=>{$('#sidebar').classList.remove('open');$('#overlay').classList.remove('show')};
+$('#chapterGrid').innerHTML=chapters.map((c,i)=>`<div class="chapter-card" data-ch="${i}"><div class="chapter-num">${i+1}</div><div><b>فصل ${i+1}: ${c[0]}</b><small>${c[1]}</small></div><span class="arrow">←</span></div>`).join('');
+document.querySelectorAll('.chapter-card').forEach(el=>el.onclick=()=>{showPage('solutions');selectChapter(+el.dataset.ch)});
+const filters=$('#solutionFilters');filters.innerHTML=chapters.map((c,i)=>`<button class="${i===0?'selected':''}" data-s="${i}">فصل ${i+1}</button>`).join('');
+function selectChapter(i){document.querySelectorAll('[data-s]').forEach(b=>b.classList.toggle('selected',+b.dataset.s===i));$('#solutionPanel').innerHTML=`<h3>تمرین‌های فصل ${i+1}: ${chapters[i][0]}</h3><p>برای درج پاسخ‌های دقیق این فصل، تصاویر واضح صفحات تمرین کتاب درسی لازم است. پس از دریافت آن صفحات، پاسخ‌ها با راه‌حل مرحله‌به‌مرحله در این قسمت قرار می‌گیرند.</p><div class="empty-state">محتوای حل‌شده این فصل هنوز بارگذاری نشده است.</div>`}
+filters.querySelectorAll('button').forEach(b=>b.onclick=()=>selectChapter(+b.dataset.s));
+
+const P=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]).replace('-','−');
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[R(0,a.length-1)],shuf=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+const L=s=>`<bdi dir="ltr">${s}</bdi>`,sup=(b,e)=>`${P(b)}<sup>${e}</sup>`;
+function mk(q,ok,bad,e){let s=[...new Set(bad)].filter(x=>x!==ok);s=shuf(s).slice(0,3);let k=1;while(s.length<3){let f=P(k++);if(f!==ok&&!s.includes(f))s.push(f)}const a=shuf([ok,...s]);return{q,a,c:a.indexOf(ok),e}}
+function num(q,ok,e){return mk(q,P(ok),[ok+1,ok-1,ok+2,ok-2,ok+3,ok*2,ok-3].filter(x=>ok<0||x>=0).map(P),e)}
+const fr=(a,b)=>L(P(a)+'/'+P(b));
+const G=[
+[()=>{const a=R(1,9),d=R(2,6),n=R(5,9),r=a+(n-1)*d;return num(`در دنبالهٔ حسابی با جملهٔ اول ${P(a)} و قدرنسبت ${P(d)}، جملهٔ ${P(n)}ام چند است؟`,r,`${P(a)} + ${P(n-1)}×${P(d)} = ${P(r)}`)},
+()=>{const a=R(-4,3),b=a+R(2,6),l=R(0,1),r=R(0,1),f=(l,r)=>L((l?'[':'(')+P(a)+'، '+P(b)+(r?']':')'));return mk(`بازهٔ ${L(P(a)+(l?' ≤ ':' < ')+'x'+(r?' ≤ ':' < ')+P(b))} را با نماد بازه بنویس.`,f(l,r),[f(1-l,r),f(l,1-r),f(1-l,1-r)],'سر بسته یعنی مرز عضو بازه است (≤)؛ سر باز یعنی عضو نیست (<).')},
+()=>{const n=R(2,5);return num(`یک مجموعه با ${P(n)} عضو چند زیرمجموعه دارد؟`,2**n,`تعداد زیرمجموعه‌ها ${sup(2,P(n))} = ${P(2**n)} است.`)}],
+[()=>{const [a,b,c]=pick([[3,4,5],[5,12,13],[8,15,17],[7,24,25]]),t=pick(['sin','cos','tan']),o={sin:[a,c],cos:[b,c],tan:[a,b]}[t],ok=fr(o[0],o[1]);return mk(`در مثلث قائم‌الزاویه‌ای با ضلع مقابل ${P(a)}، ضلع مجاور ${P(b)} و وتر ${P(c)}، مقدار ${t} این زاویه چند است؟`,ok,[[a,c],[b,c],[a,b],[b,a],[c,a],[c,b]].map(x=>fr(x[0],x[1])),'sin = مقابل ÷ وتر ، cos = مجاور ÷ وتر ، tan = مقابل ÷ مجاور')},
+()=>{const [q,r]=pick([['sin ۳۰°','۱/۲'],['cos ۶۰°','۱/۲'],['tan ۴۵°','۱'],['cos ۳۰°','√۳/۲'],['sin ۴۵°','√۲/۲'],['sin ۶۰°','√۳/۲']]);return mk(`مقدار ${L(q)} کدام است؟`,L(r),['۱/۲','۱','√۳/۲','√۲/۲','√۳/۳'].map(L),'این مقدارها را باید از زاویه‌های ویژهٔ ۳۰°، ۴۵° و ۶۰° به خاطر داشت.')},
+()=>{const x=pick([20,25,30,35,40,50]);return num(`اگر sin ${P(x)}° = cos ؟° باشد، جای «؟» چه عددی است؟`,90-x,'sin α = cos(۹۰° − α)')}],
+[()=>{const a=R(2,5),m=R(2,6),n=R(2,6);return num(`${sup(a,P(m))} × ${sup(a,P(n))} = ${sup(a,'؟')}`,m+n,'در ضرب توان‌هایی با پایهٔ یکسان، نماها با هم جمع می‌شوند.')},
+()=>{const [b,p,q,r]=pick([[8,1,3,2],[27,1,3,3],[16,1,2,4],[81,1,2,9],[32,1,5,2],[8,2,3,4],[27,2,3,9]]);return num(`${P(b)}<sup>${P(p)}/${P(q)}</sup> = ؟`,r,'نمای کسری p/q یعنی ریشهٔ q‌ام را بگیر و سپس به توان p برسان.')},
+()=>{const a=R(2,4),m=R(2,5),n=R(2,4);return num(`(${sup(a,P(m))})<sup>${P(n)}</sup> = ${sup(a,'؟')}`,m*n,'توان توان: نماها در هم ضرب می‌شوند.')}],
+[()=>{const x=R(-4,8),a=R(2,6),b=R(1,9);return num(`معادلهٔ ${L(P(a)+'x + '+P(b)+' = '+P(a*x+b))} را حل کن؛ x چند است؟`,x,`${P(b)} را به طرف دیگر ببر و بر ${P(a)} تقسیم کن: x = ${P(x)}`)},
+()=>{const k=R(1,5),m=R(2,6);return num(`کوچک‌ترین عدد صحیحی که در نامعادلهٔ ${L('x − '+P(k)+' > '+P(m))} صدق می‌کند چند است؟`,k+m+1,`x > ${P(k+m)} است؛ پس کوچک‌ترین عدد صحیح ${P(k+m+1)} می‌شود.`)},
+()=>{const p=R(1,6),q=R(-5,-1);return num(`مجموع ریشه‌های معادلهٔ ${L('(x − '+P(p)+')(x + '+P(-q)+') = 0')} چند است؟`,p+q,`ریشه‌ها ${P(p)} و ${P(q)} هستند.`)}],
+[()=>{const a=R(2,6),b=R(-5,5),x=R(-3,5);return num(`اگر ${L('f(x) = '+P(a)+'x '+(b<0?'− ':'+ ')+P(Math.abs(b)))} باشد، ${L('f('+P(x)+')')} چند است؟`,a*x+b,'به‌جای x عدد را بگذار و حساب کن.')},
+()=>{const k=R(1,9);return num(`دامنهٔ ${L('f(x) = 1/(x − '+P(k)+')')} همهٔ اعداد حقیقی به‌جز کدام عدد است؟`,k,'مخرج نباید صفر شود.')},
+()=>{const k=R(2,7);return num(`اگر ${L('f(x) = x²')} باشد، ${L('f(−'+P(k)+')')} چند است؟`,k*k,'عدد منفی به توان ۲ مثبت می‌شود.')}],
+[()=>{const s=R(2,6),p=R(2,5);return num(`${P(s)} پیراهن و ${P(p)} شلوار چند ترکیب لباس می‌سازند؟`,s*p,'اصل ضرب: تعداد حالت‌ها در هم ضرب می‌شود.')},
+()=>{const n=R(3,5);let f=1;for(let i=2;i<=n;i++)f*=i;return num(`${P(n)} نفر به چند طریق در یک صف می‌ایستند؟`,f,`${P(n)}! = ${P(f)}`)},
+()=>{const k=R(4,6);return num(`با ارقام ۱ تا ${P(k)} چند عدد دو رقمی با ارقام غیرتکراری می‌توان نوشت؟`,k*(k-1),`${P(k)} انتخاب برای رقم دهگان و ${P(k-1)} انتخاب برای رقم یکان.`)}],
+[()=>{const m=R(8,14),x=R(0,2),y=R(-2,2),z=R(-2,2),d=[x,y,z,-(x+y+z)];return num(`میانگین داده‌های ${shuf(d.map(v=>m+v)).map(P).join('، ')} چند است؟`,m,'مجموع داده‌ها را بر تعدادشان تقسیم کن.')},
+()=>{const s=new Set;while(s.size<5)s.add(R(1,20));const a=[...s],o=[...a].sort((x,y)=>x-y);return num(`میانهٔ داده‌های ${a.map(P).join('، ')} چند است؟`,o[2],'اول داده‌ها را مرتب کن؛ عدد وسط میانه است.')},
+()=>{const [t,r]=pick([['زوج','۱/۲'],['بزرگ‌تر از ۴','۱/۳'],['مضرب ۳','۱/۳'],['اول','۱/۲'],['کوچک‌تر از ۳','۱/۳']]);return mk(`در پرتاب یک تاس سالم، احتمال آمدن عددی ${t} چقدر است؟`,L(r),['۱/۲','۱/۳','۱/۶','۲/۳','۵/۶'].map(L),'احتمال = تعداد حالت‌های مطلوب ÷ تعداد کل حالت‌ها (۶)')}]
+];
+const TT=20000,NQ=8;let ch=0,Q=[],qi=0,score=0,streak=0,lives=3,right=0,ans=false,tm=null,t0=0;
+const bestAll=()=>{try{return JSON.parse(localStorage.getItem('riazi10-best')||'{}')}catch(e){return{}}};
+function intro(msg){$('#gTitle').textContent='فصل '+P(ch+1)+': '+chapters[ch][0];const b=bestAll()[ch];$('#gInfo').innerHTML=(msg?msg+'<br>':'')+`${P(NQ)} سؤال تازه، ${P(3)} جان و ${P(20)} ثانیه برای هر سؤال. جواب‌های پشت‌سرهم امتیاز بیشتری دارند.`+(b?`<br>بهترین امتیاز تو در این فصل: <b>${P(b)}</b>`:'');$('#gStart').hidden=false;$('#gPlay').hidden=true;$('#gGo').textContent=msg?'دور تازه':'شروع دور جدید'}
+function chips(){$('#gChapters').innerHTML=chapters.map((c,i)=>`<button class="${i===ch?'selected':''}" data-g="${i}" title="${c[0]}">فصل ${P(i+1)}</button>`).join('');document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{clearInterval(tm);ch=+b.dataset.g;chips();intro()})}
+function hud(){$('#score').textContent=P(score);$('#gStreak').textContent=P(streak);$('#gLives').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives)}
+function render(){ans=false;const q=Q[qi];$('#gameProgress').textContent=`سؤال ${P(qi+1)} از ${P(NQ)}`;$('#gameQuestion').innerHTML=q.q;$('#gameAnswers').innerHTML=q.a.map((a,i)=>`<button data-a="${i}">${a}</button>`).join('');$('#gameAnswers').querySelectorAll('button').forEach(b=>b.onclick=()=>settle(+b.dataset.a));$('#gameFeedback').innerHTML='';$('#nextQuestion').disabled=true;$('#nextQuestion').textContent=qi===NQ-1?'پایان':'سؤال بعدی';hud();t0=Date.now();clearInterval(tm);tm=setInterval(()=>{const left=TT-(Date.now()-t0);$('#gBar').style.width=Math.max(0,left/TT*100)+'%';if(left<=0)settle(-1)},100)}
+function settle(n){if(ans)return;ans=true;clearInterval(tm);const q=Q[qi],left=Math.max(0,TT-(Date.now()-t0)),bs=$('#gameAnswers').children;[...bs].forEach(b=>b.disabled=true);if(n===q.c){right++;streak++;const g=10+Math.min(streak-1,4)*2+Math.floor(left/4000);score+=g;bs[n].classList.add('correct');$('#gameFeedback').innerHTML=`آفرین! +${P(g)} امتیاز. ${q.e}`}else{lives--;streak=0;if(n>=0)bs[n].classList.add('wrong');bs[q.c].classList.add('correct');$('#gameFeedback').innerHTML=(n<0?'زمان تمام شد. ':'درست نیست. ')+q.e}hud();$('#nextQuestion').disabled=false;if(lives===0)$('#nextQuestion').textContent='پایان'}
+function finish(){clearInterval(tm);try{const b=bestAll();if(score>(b[ch]||0)){b[ch]=score;localStorage.setItem('riazi10-best',JSON.stringify(b))}}catch(e){}const st=right>=7?3:right>=5?2:1;intro(`${'★'.repeat(st)}${'☆'.repeat(3-st)} ${P(right)} پاسخ درست از ${P(NQ)} · امتیاز: ${P(score)}`)}
+$('#gGo').onclick=()=>{Q=Array.from({length:NQ},()=>pick(G[ch])());qi=0;score=0;streak=0;lives=3;right=0;$('#gStart').hidden=true;$('#gPlay').hidden=false;render()};
+$('#nextQuestion').onclick=()=>{if(lives===0||qi===NQ-1)finish();else{qi++;render()}};
+chips();intro();
+
+const T=[
+[['اگر A={۱، ۲، ۳} و B={۳، ۴} باشد، A∪B چند عضو دارد؟',['۳','۴','۵','۶'],1,'اجتماع می‌شود {۱، ۲، ۳، ۴}؛ عدد ۳ فقط یک بار شمرده می‌شود.'],
+['یک مجموعهٔ سه‌عضوی چند زیرمجموعه دارد؟',['۶','۸','۹','۳'],1,'تعداد زیرمجموعه‌ها '+sup(2,'۳')+' = ۸ است.'],
+['بازهٔ '+L('[−۲، ۳)')+' با کدام نامساوی نشان داده می‌شود؟',[L('−۲ < x ≤ ۳'),L('−۲ ≤ x < ۳'),L('−۲ ≤ x ≤ ۳'),L('−۲ < x < ۳')],1,'سر چپ بسته است (≤) و سر راست باز (<).'],
+['جملهٔ دهم دنبالهٔ حسابی ۳، ۷، ۱۱، ... کدام است؟',['۳۹','۴۳','۳۵','۴۰'],0,'a = ۳ و d = ۴؛ ۳ + ۹×۴ = ۳۹.'],
+['جملهٔ پنجم دنبالهٔ هندسی ۲، ۶، ۱۸، ... کدام است؟',['۵۴','۱۶۲','۴۸۶','۸۱'],1,'قدرنسبت ۳ است؛ ۲×'+sup(3,'۴')+' = ۱۶۲.']],
+[['در مثلث قائم‌الزاویهٔ ۳-۴-۵، سینوس زاویه‌ای که ضلع مقابلش ۳ است چند است؟',[L('۳/۵'),L('۴/۵'),L('۳/۴'),L('۵/۳')],0,'سینوس = مقابل ÷ وتر = ۳/۵.'],
+['مقدار tan ۴۵° کدام است؟',['۰','۱',L('√۲/۲'),L('√۳')],1,'در زاویهٔ ۴۵° ضلع مقابل و مجاور برابرند.'],
+['مقدار cos ۶۰° کدام است؟',[L('√۳/۲'),L('۱/۲'),'۱','۰'],1,'cos ۶۰° = sin ۳۰° = ۱/۲.'],
+['اگر زاویهٔ حادهٔ α داشته باشیم sin α = ۰٫۶، آنگاه cos α چند است؟',['۰٫۴','۰٫۶','۰٫۸','۱'],2,'از sin²+cos²=۱: cos²=۱−۰٫۳۶=۰٫۶۴ و cos = ۰٫۸.'],
+['زاویهٔ ۱۸۰ درجه چند رادیان است؟',[L('π/۲'),'π','۲π',L('π/۴')],1,'۱۸۰° برابر π رادیان است.']],
+[['مقدار '+L('∛(−۸)')+' کدام است؟',['۲','−۲','−۴','تعریف نشده'],1,'ریشهٔ فرد از عدد منفی تعریف می‌شود: (−۲)³ = −۸.'],
+['حاصل '+sup(2,'۳')+' × '+sup(2,'۴')+' کدام است؟',['۱۲۸','۶۴','۲۵۶','۱۴'],0,'نماها جمع می‌شوند: '+sup(2,'۷')+' = ۱۲۸.'],
+['حاصل '+sup(27,L('۲/۳'))+' کدام است؟',['۶','۹','۱۸','۳'],1,'ریشهٔ سوم ۲۷ می‌شود ۳ و ۳² = ۹.'],
+['حاصل '+L('(x+۳)(x−۳)')+' کدام است؟',[L('x² + ۹'),L('x² − ۹'),L('x² − ۶x + ۹'),L('x² − ۳')],1,'اتحاد مزدوج: '+L('(a+b)(a−b) = a² − b²')+'.'],
+['تجزیهٔ '+L('x² − ۶x + ۹')+' کدام است؟',[L('(x+۳)²'),L('(x−۳)²'),L('(x−۹)(x+۱)'),L('(x−۳)(x+۳)')],1,'اتحاد مربع دوجمله‌ای: '+L('(x−۳)²')+'.']],
+[['رأس سهمی '+L('y = x² − ۴x + ۵')+' کدام نقطه است؟',[L('(۲، ۱)'),L('(−۲، ۱)'),L('(۲، ۵)'),L('(۴، ۵)')],0,'مربع کامل: '+L('y = (x−۲)² + ۱')+' پس رأس (۲، ۱) است.'],
+['مجموع ریشه‌های معادلهٔ '+L('x² − ۵x + ۶ = ۰')+' چند است؟',['۵','۶','−۵','۱'],0,'ریشه‌ها ۲ و ۳ هستند؛ مجموعشان ۵ است.'],
+['دلتای معادلهٔ '+L('x² − ۴x + ۳ = ۰')+' چند است؟',['۴','۲۸','۱۶','−۴'],0,L('Δ = b² − ۴ac = ۱۶ − ۱۲ = ۴')+'؛ پس دو ریشهٔ متمایز دارد.'],
+['عبارت '+L('۲x − ۶')+' به ازای کدام x مثبت است؟',[L('x > ۳'),L('x < ۳'),L('x > −۳'),L('x > ۶')],0,'ریشه x=۳ است و ضریب x مثبت؛ پس بعد از ۳ مثبت می‌شود.'],
+['مجموعه جواب نامعادلهٔ '+L('x − ۲ > ۳')+' کدام است؟',[L('(−∞، ۵)'),L('(۵، +∞)'),L('[۵، +∞)'),L('(−∞، ۱)')],1,'x > ۵ است و ۵ خودش جواب نیست.']],
+[['اگر '+L('f(x) = ۲x − ۱')+' باشد، '+L('f(۳)')+' چند است؟',['۳','۵','۶','۷'],1,'۲×۳ − ۱ = ۵.'],
+['دامنهٔ تابع '+L('f(x) = ۱/(x − ۲)')+' کدام است؟',['همهٔ اعداد حقیقی',L('ℝ − {۲}'),L('ℝ − {−۲}'),L('(۲، +∞)')],1,'مخرج نباید صفر شود، پس x ≠ ۲.'],
+['نمودار '+L('y = ۲x + ۱')+' محور y‌ها را در کدام نقطه قطع می‌کند؟',[L('(۰، ۱)'),L('(۱، ۰)'),L('(۰، ۲)'),L('(−۱، ۰)')],0,'برای x = ۰ مقدار y برابر ۱ می‌شود.'],
+['اگر '+L('f(x) = x²')+' باشد، '+L('f(−۳)')+' چند است؟',['−۹','۹','۶','−۶'],1,'(−۳)² = ۹.'],
+['کدام رابطه تابع نیست؟',[L('{(۱،۲)، (۲،۳)، (۳،۴)}'),L('{(۱،۲)، (۱،۳)، (۲،۴)}'),L('{(۱،۵)، (۲،۵)، (۳،۵)}'),L('{(۱،۱)، (۲،۴)، (۳،۹)}')],1,'در گزینهٔ دوم ورودی ۱ دو خروجی متفاوت دارد.']],
+[['۴ پیراهن و ۳ شلوار چند ترکیب لباس می‌سازند؟',['۷','۱۲','۹','۲۴'],1,'اصل ضرب: ۴×۳ = ۱۲.'],
+['حاصل !۵ کدام است؟',['۲۵','۱۰۰','۱۲۰','۲۴'],2,'۵×۴×۳×۲×۱ = ۱۲۰.'],
+['با ارقام ۱، ۲، ۳ و ۴ چند عدد سه‌رقمی با ارقام متمایز می‌توان نوشت؟',['۱۲','۲۴','۶۴','۳۶'],1,'۴×۳×۲ = ۲۴.'],
+['سه مدال طلا، نقره و برنز به چند طریق بین ۵ نفر داده می‌شود؟',['۱۵','۶۰','۱۲۵','۱۰'],1,'۵×۴×۳ = ۶۰.'],
+['به ۳ راه زمینی یا ۲ راه هوایی می‌شود سفر کرد. روی‌هم چند راه داریم؟',['۵','۶','۳','۱'],0,'راه‌ها جدا از هم‌اند؛ اصل جمع: ۳+۲ = ۵.']],
+[['میانگین داده‌های ۲، ۴، ۶ و ۸ کدام است؟',['۴','۵','۶','۷'],1,'مجموع ۲۰ است و تعداد داده‌ها ۴.'],
+['میانهٔ داده‌های ۷، ۱، ۳، ۹، ۵ کدام است؟',['۳','۵','۷','۹'],1,'مرتب‌شده: ۱، ۳، ۵، ۷، ۹؛ عدد وسط ۵ است.'],
+['در پرتاب یک تاس سالم، احتمال آمدن عدد زوج چقدر است؟',[L('۱/۶'),L('۱/۳'),L('۱/۲'),L('۲/۳')],2,'سه حالت مطلوب (۲، ۴، ۶) از شش حالت.'],
+['در کیسه‌ای ۳ مهرهٔ قرمز و ۲ مهرهٔ آبی است. احتمال آبی بودن مهرهٔ انتخابی چقدر است؟',[L('۲/۳'),L('۳/۵'),L('۲/۵'),L('۱/۵')],2,'دو حالت مطلوب از پنج حالت.'],
+['دامنهٔ تغییرات داده‌های ۳، ۸، ۱۲ و ۵ چند است؟',['۹','۵','۱۲','۸'],0,'بزرگ‌ترین منهای کوچک‌ترین: ۱۲ − ۳ = ۹.']]
+];
+let tc=0,tdone=0,tright=0;
+function tChips(){$('#tChapters').innerHTML=chapters.map((c,i)=>`<button class="${i===tc?'selected':''}" data-t="${i}" title="${c[0]}">فصل ${P(i+1)}</button>`).join('');document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tc=+b.dataset.t;tChips();tRender()})}
+function tRender(){tdone=0;tright=0;tScore();$('#tList').innerHTML=T[tc].map((q,i)=>`<div class="tq" data-i="${i}"><h4>${P(i+1)}. ${q[0]}</h4><div class="answers">${q[1].map((a,j)=>`<button data-j="${j}">${a}</button>`).join('')}</div><div class="game-feedback"></div></div>`).join('');document.querySelectorAll('.tq').forEach(card=>{const q=T[tc][+card.dataset.i],bs=card.querySelectorAll('button');bs.forEach(b=>b.onclick=()=>{const j=+b.dataset.j;bs.forEach(x=>x.disabled=true);tdone++;if(j===q[2]){tright++;b.classList.add('correct');card.querySelector('.game-feedback').innerHTML='درست است. '+q[3]}else{b.classList.add('wrong');bs[q[2]].classList.add('correct');card.querySelector('.game-feedback').innerHTML='درست نیست. '+q[3]}tScore()})})}
+function tScore(){$('#tScore').innerHTML=`فصل ${P(tc+1)}: ${chapters[tc][0]} · پاسخ درست: <b>${P(tright)}</b> از ${P(tdone)} سؤال پاسخ‌داده‌شده`}
+tChips();tRender();
+const EQ=(q,b,a)=>[q,b,a];
+const examData={
+first:[
+EQ('درستی یا نادرستی عبارت‌ها را مشخص کنید. الف) مجموعهٔ اعداد صحیح بین ۳− و ۲− متناهی است. ب) متمم بازهٔ '+L('(−∞، ۱]')+' در '+L('ℝ')+' برابر '+L('(۱، +∞)')+' است.',1,'الف) درست (مجموعهٔ تهی متناهی است). ب) درست.'),
+EQ('جای خالی را کامل کنید. الف) طول بازهٔ '+L('(−۳، ۷]')+' برابر ...... است. ب) واسطهٔ هندسی بین ۸ و ۱۸ برابر ...... است.',1,'الف) ۱۰ ب) '+L('√(۸×۱۸) = ۱۲')),
+EQ('اگر '+L('A = {x∈ℝ | −۱ ≤ x < ۴}')+' و '+L('B = (۲، ۶]')+' باشد، '+L('A∩B')+' و '+L('A∪B')+' را به صورت بازه بنویسید.',1.5,L('A∩B = (۲، ۴)')+' و '+L('A∪B = [−۱، ۶]')),
+EQ('در یک دنبالهٔ حسابی جملهٔ سوم ۷ و جملهٔ هفتم ۱۹ است. جملهٔ عمومی دنباله را بنویسید.',1.5,'۴d = ۱۲ پس d = ۳؛ a₁ = ۷ − ۶ = ۱؛ '+L('aₙ = ۳n − ۲')),
+EQ('جملهٔ پنجم دنبالهٔ هندسی ۳، ۶، ۱۲، ... را بنویسید.',1,'قدرنسبت ۲ است؛ ۳×'+sup(2,'۴')+' = ۴۸.'),
+EQ('حاصل '+L('∛(−۲۷) + ۸^(۲/۳)')+' را به دست آورید.',1.5,'−۳ + ۴ = ۱'),
+EQ('تجزیه کنید: الف) '+L('x² − ۱۶')+' ب) '+L('x² + ۶x + ۹'),2,'الف) '+L('(x−۴)(x+۴)')+' ب) '+L('(x+۳)²')),
+EQ('ساده کنید: '+L('(x² − ۹) ÷ (x² + ۵x + ۶)'),2,L('(x−۳)(x+۳)')+' ÷ '+L('(x+۲)(x+۳)')+' = '+L('(x−۳)/(x+۲)')),
+EQ('معادلهٔ '+L('x² − ۵x + ۶ = ۰')+' را حل کنید.',1.5,L('(x−۲)(x−۳) = ۰')+' پس x = ۲ یا x = ۳'),
+EQ('نامعادلهٔ '+L('۳x − ۵ ≤ ۱۰')+' را حل و جواب را به صورت بازه بنویسید.',1.5,'۳x ≤ ۱۵ پس x ≤ ۵؛ '+L('(−∞، ۵]')),
+EQ('اگر '+L('n(A)=۱۲، n(B)=۸ و n(A∩B)=۳')+' باشد، '+L('n(A∪B)')+' را بیابید.',1.5,'۱۲ + ۸ − ۳ = ۱۷'),
+EQ('مخرج کسر '+L('۱/(√۵ − ۲)')+' را گویا کنید.',2,'ضرب در مزدوج: '+L('(√۵+۲)/(۵−۴) = √۵ + ۲')),
+EQ('دو عدد بیابید که مجموعشان ۱۰ و حاصل‌ضربشان ۲۱ باشد.',2,L('x² − ۱۰x + ۲۱ = ۰')+' پس اعداد ۳ و ۷ هستند.')],
+second:[
+EQ('درست یا نادرست: الف) هر رابطه‌ای یک تابع است. ب) احتمال پیشامد قطعی برابر ۱ است.',1,'الف) نادرست ب) درست'),
+EQ('جای خالی: الف) '+L('sin ۳۰°')+' = ...... ب) تعداد حالت‌های ایستادن ۴ نفر در یک صف ...... است.',1,'الف) '+L('۱/۲')+' ب) ۴! = ۲۴'),
+EQ('در مثلث قائم‌الزاویه‌ای با ضلع‌های ۶ و ۸ و وتر ۱۰، sin و cos و tan زاویه‌ای که ضلع مقابلش ۶ است را بنویسید.',1.5,'sin = '+L('۳/۵')+'، cos = '+L('۴/۵')+'، tan = '+L('۳/۴')),
+EQ('حاصل '+L('۱/(x−۱) + ۲/(x+۱)')+' را ساده کنید.',1.5,L('(x+۱+۲x−۲)/(x²−۱) = (۳x−۱)/(x²−۱)')),
+EQ('معادلهٔ '+L('x² − ۴x − ۵ = ۰')+' را حل کنید.',1.5,L('(x−۵)(x+۱) = ۰')+' پس x = ۵ یا x = −۱'),
+EQ('اگر '+L('f(x) = ۳x − ۲')+' باشد، '+L('f(۴)')+' را بیابید و x را طوری پیدا کنید که '+L('f(x) = ۱۳')+' شود.',1.5,'f(۴) = ۱۰؛ ۳x − ۲ = ۱۳ پس x = ۵'),
+EQ('دامنهٔ توابع '+L('f(x) = √(x−۳)')+' و '+L('g(x) = ۱/(x+۲)')+' را بنویسید.',2,L('D_f = [۳، +∞)')+' و '+L('D_g = ℝ − {−۲}')),
+EQ('محل برخورد خط '+L('y = ۲x − ۴')+' با محورهای مختصات را بیابید.',2,'x=۰: '+L('(۰، −۴)')+' ؛ y=۰: '+L('(۲، ۰)')),
+EQ('با ارقام ۱ تا ۵ چند عدد دو رقمی با ارقام متمایز می‌توان نوشت؟',1.5,'۵ × ۴ = ۲۰'),
+EQ('۵ نفر در یک صف می‌ایستند. به چند طریق دو نفر مشخص کنار هم قرار می‌گیرند؟',2,'دو نفر را یک بستهٔ دوحالته بگیر: ۴! × ۲ = ۴۸'),
+EQ('میانگین و میانهٔ داده‌های ۴، ۸، ۶، ۱۰، ۱۲ را بیابید.',1.5,'میانگین: ۴۰ ÷ ۵ = ۸؛ مرتب: ۴، ۶، ۸، ۱۰، ۱۲ پس میانه ۸'),
+EQ('در پرتاب دو سکهٔ سالم، احتمال اینکه هر دو «رو» بیایند چقدر است؟',1.5,L('۱/۴')+' (یک حالت از چهار حالت)'),
+EQ('دامنهٔ تغییرات داده‌های ۳، ۹، ۵ و ۱۲ را بنویسید.',1.5,'۱۲ − ۳ = ۹')]
+};
+const chEx=[
+[EQ('درست یا نادرست: الف) مجموعهٔ اعداد طبیعی نامتناهی است. ب) اگر '+L('A∩B = ∅')+' باشد، A و B جدا از هم‌اند.',2,'الف) درست ب) درست'),EQ(L('[−۲، ۵) ∩ (۰، ۷]')+' را به صورت بازه بنویسید.',2.5,L('(۰، ۵)')),EQ('جملهٔ بیستم دنبالهٔ حسابی با جملهٔ اول ۵ و قدرنسبت ۳ را بیابید.',2.5,'۵ + ۱۹×۳ = ۶۲'),EQ('در دنبالهٔ هندسی با جملهٔ اول ۲ و جملهٔ چهارم ۵۴، جملهٔ ششم را بیابید.',3,sup('r','۳')+' = ۲۷ پس r = ۳؛ ۲×'+sup(3,'۵')+' = ۴۸۶')],
+[EQ('حاصل '+L('sin ۳۰° + cos ۶۰°')+' را بنویسید.',2,L('۱/۲ + ۱/۲ = ۱')),EQ('در مثلث قائم‌الزاویه‌ای وتر ۱۳ و یک ضلع ۵ است. tan زاویه‌ای که ضلع مقابلش ۵ است چند است؟',2.5,'ضلع دیگر ۱۲ است؛ '+L('tan = ۵/۱۲')),EQ('زاویهٔ ۱۲۰ درجه چند رادیان است؟',2.5,L('۱۲۰ × π/۱۸۰ = ۲π/۳')),EQ('اگر '+L('tan α = ۳/۴')+' و α حاده باشد، sin α و cos α را بیابید.',3,'مثلث ۳-۴-۵: '+L('sin α = ۳/۵')+' و '+L('cos α = ۴/۵'))],
+[EQ('حاصل '+sup(32,L('۱/۵'))+' را بنویسید.',2,'ریشهٔ پنجم ۳۲ برابر ۲ است.'),EQ('ساده کنید: '+L('(۲³ × ۲⁴) ÷ ۲⁵'),2.5,'۲^(۷−۵) = ۲² = ۴'),EQ('حاصل '+L('(x+۲)(x² − ۲x + ۴)')+' را با اتحاد بنویسید.',2.5,L('x³ + ۸')),EQ('تجزیه کنید: '+L('۲x² − ۸'),3,L('۲(x² − ۴) = ۲(x−۲)(x+۲)'))],
+[EQ('معادلهٔ '+L('x² − ۷x + ۱۲ = ۰')+' را به روش تجزیه حل کنید.',2,L('(x−۳)(x−۴) = ۰')+' پس x = ۳ یا x = ۴'),EQ('برای سهمی '+L('y = x² − ۲x − ۳')+' رأس، خط تقارن و محل برخورد با محورها را بنویسید.',2.5,'مربع کامل: '+L('y = (x−۱)² − ۴')+'؛ رأس '+L('(۱، −۴)')+' و خط تقارن x = ۱. با محور y: '+L('(۰، −۳)')+'. با محور x: '+L('(x−۳)(x+۱) = ۰')+' پس '+L('(−۱، ۰)')+' و '+L('(۳، ۰)')),EQ('معادلهٔ '+L('۲x² + ۳x − ۲ = ۰')+' را با فرمول کلی حل کنید.',2.5,L('Δ = ۹ + ۱۶ = ۲۵')+'؛ '+L('x = (−۳ ± ۵)/۴')+' پس x = ۱/۲ یا x = −۲'),EQ('عبارت '+L('(x − ۱)(۳ − x)')+' را تعیین علامت کنید.',3,'ریشه‌ها ۱ و ۳ هستند و ضریب '+L('x²')+' منفی است. عبارت در بازهٔ '+L('(۱، ۳)')+' مثبت و بیرون آن منفی است؛ در x=۱ و x=۳ صفر است.')],
+[EQ('اگر '+L('f(x) = ۴x − ۳')+' باشد، '+L('f(۲)')+' را بیابید.',2,'۸ − ۳ = ۵'),EQ('دامنهٔ تابع '+L('f(x) = ۱/(x − ۵)')+' را بنویسید.',2.5,L('ℝ − {۵}')),EQ('معادلهٔ خطی را بنویسید که از نقطه‌های '+L('(۰، ۱)')+' و '+L('(۲، ۵)')+' می‌گذرد.',2.5,'شیب = ۴÷۲ = ۲؛ عرض از مبدأ ۱؛ '+L('y = ۲x + ۱')),EQ('اگر '+L('f(x) = x² − ۱')+' باشد، '+L('f(۳) − f(−۳)')+' را بیابید.',3,'f(۳) = ۸ و f(−۳) = ۸ پس تفاضل ۰ است.')],
+[EQ('بین شهر A و B سه جاده و بین B و C چهار جاده است. از A به C (از طریق B) چند مسیر داریم؟',2,'۳ × ۴ = ۱۲'),EQ('۶ نفر به چند طریق در یک صف می‌ایستند؟',2.5,'۶! = ۷۲۰'),EQ('با ارقام ۱ تا ۵ چند عدد سه‌رقمی با ارقام متمایز می‌توان نوشت؟',2.5,'۵×۴×۳ = ۶۰'),EQ('۵ نفر در یک صف‌اند. به چند طریق دو نفر مشخص کنار هم باشند؟',3,'۴! × ۲! = ۴۸')],
+[EQ('میانگین داده‌های ۵، ۷، ۹ و ۱۱ را بیابید.',2,'۳۲ ÷ ۴ = ۸'),EQ('میانهٔ داده‌های ۲، ۹، ۴، ۷، ۱۰، ۶ را بیابید.',2.5,'مرتب: ۲، ۴، ۶، ۷، ۹، ۱۰؛ میانه = (۶+۷)÷۲ = ۶/۵'),EQ('در پرتاب دو تاس، احتمال اینکه مجموع اعداد ۷ شود چقدر است؟',2.5,'۶ حالت از ۳۶ حالت: '+L('۱/۶')),EQ('در کیسه‌ای ۴ مهرهٔ قرمز و ۶ مهرهٔ آبی است. احتمال قرمز بودن یک مهره چقدر است؟',3,L('۴/۱۰ = ۲/۵'))]
+];
+let exT='first',exC=0;
+const fb=n=>P(String(n).replace('.','/'));
+function setExam(type){exT=type;document.querySelectorAll('[data-exam]').forEach(b=>b.classList.toggle('selected',b.dataset.exam===type));$('#exChips').hidden=type!=='chapter';drawExam()}
+function drawExam(){const rows=exT==='chapter'?chEx[exC]:examData[exT],sum=rows.reduce((s,r)=>s+r[1],0);$('#paperTitle').textContent=exT==='first'?'آزمون نوبت اول ریاضی دهم تجربی (فصل ۱ تا ۴)':exT==='second'?'آزمون نوبت دوم ریاضی دهم تجربی (کل کتاب)':`آزمون فصل ${P(exC+1)}: ${chapters[exC][0]}`;$('#examRows').innerHTML=rows.map((r,i)=>`<tr><td>${P(i+1)}</td><td>${r[0]}</td><td class="bc">${fb(r[1])}</td><td class="ans-col">${r[2]}</td></tr>`).join('')+`<tr><td></td><td><b>جمع بارم</b></td><td class="bc"><b>${fb(sum)}</b></td><td class="ans-col"></td></tr>`;$('#exChips').innerHTML=chapters.map((c,i)=>`<button class="${i===exC?'selected':''}" data-ec="${i}">فصل ${P(i+1)}</button>`).join('');document.querySelectorAll('[data-ec]').forEach(b=>b.onclick=()=>{exC=+b.dataset.ec;drawExam()})}
+$('#exAns').onclick=()=>{const s=$('#examPaper').classList.toggle('show-ans');$('#exAns').textContent=s?'پنهان کردن پاسخ‌ها':'نمایش پاسخ‌ها'};
+document.querySelectorAll('[data-exam]').forEach(b=>b.onclick=()=>setExam(b.dataset.exam));setExam('first');
+
+const chat=$('#chatArea'),input=$('#promptInput');let chosenImage=null;
+function addMsg(text,who='user'){let d=document.createElement('div');d.className=who==='user'?'user-msg':'assistant-msg';d.innerHTML=who==='user'?`<div class="bubble"></div>`:`<div class="avatar">∑</div><div class="bubble"><b>ریاضی‌یار</b><p></p></div>`;d.querySelector(who==='user'?'.bubble':'p').textContent=text;chat.appendChild(d);d.scrollIntoView({behavior:'smooth',block:'nearest'})}
+function send(){let t=input.value.trim();if(!t&&!chosenImage)return;addMsg((chosenImage?'[تصویر پیوست شد] ':'')+t,'user');input.value='';let reply='این نسخه فعلاً حالت نمایشی دارد و به موتور هوش مصنوعی متصل نیست. برای پاسخ دقیق، باید سرویس هوش مصنوعی از طریق سرور امن به سایت وصل شود. می‌توانم رابط را برای اتصال آماده نگه دارم.';setTimeout(()=>addMsg(reply,'ai'),350);chosenImage=null;$('#attachmentPreview').innerHTML=''}
+$('#sendBtn').onclick=send;input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}});
+document.querySelectorAll('.quick').forEach(b=>b.onclick=()=>{input.value=b.dataset.prompt;input.focus()});
+$('#imageInput').onchange=e=>{let f=e.target.files[0];if(!f)return;chosenImage=f;let url=URL.createObjectURL(f);$('#attachmentPreview').innerHTML=`<img src="${url}" alt="پیش‌نمایش تصویر">`};
+$('#micBtn').onclick=()=>{let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){alert('تشخیص گفتار در این مرورگر پشتیبانی نمی‌شود. از مرورگر به‌روز استفاده کن یا سؤال را تایپ کن.');return}let r=new SR();r.lang='fa-IR';r.onresult=e=>{input.value+=(input.value?' ':'')+e.results[0][0].transcript};r.onerror=()=>alert('دسترسی میکروفون فعال نیست یا گفتار تشخیص داده نشد.');r.start()};
+
+
+const SOL=[[
+['درس اول: مجموعه‌های متناهی و نامتناهی',[
+['تمرین ۱ — مضرب‌های طبیعی ۵','مجموعهٔ U شامل مضرب‌های طبیعی ۵ است؛ اعضا، متناهی بودن، زیرمجموعه‌ها.',`<b>الف)</b> ${L('U = {۵، ۱۰، ۱۵، ۲۰، ...}')}<br><b>ب)</b> نامتناهی؛ اعضا هیچ‌وقت تمام نمی‌شوند.<br><b>پ)</b> یک زیرمجموعهٔ متناهی: ${L('{۵، ۱۰}')}<br><b>ت)</b> ${L('C = {۱۰، ۲۰، ۳۰، ...}')} و ${L('D = {۲۰، ۴۰، ۶۰، ...}')}؛ هر دو نامتناهی‌اند و هر مضرب ۲۰ مضرب ۱۰ هم هست، پس ${L('D ⊆ C')}.`],
+['تمرین ۲ — متناهی یا نامتناهی','شش مجموعه را طبقه‌بندی کن.',`<b>الف)</b> اعداد طبیعی: نامتناهی.<br><b>ب)</b> شمارنده‌های طبیعی ۳۶: متناهی؛ ${L('{۱، ۲، ۳، ۴، ۶، ۹، ۱۲، ۱۸، ۳۶}')} یعنی ۹ عضو.<br><b>پ)</b> هر بازهٔ باز با دو سر متفاوت: نامتناهی، چون بین هر دو عدد بی‌شمار عدد حقیقی هست.<br><b>ت)</b> ${L('A = {x∈ℕ | ۱ < x < ۲}')}: عدد طبیعی بین ۱ و ۲ نداریم، پس ${L('A = ∅')} و متناهی (۰ عضو) است.<br><b>ث)</b> مضرب‌های طبیعی ۱۰۰: نامتناهی.`],
+['تمرین ۳ — اشتراک متناهی','دو مجموعهٔ نامتناهی بساز که اشتراکشان متناهی باشد.',`${L('A = {x∈ℤ | x ≥ ۱}')} و ${L('B = {x∈ℤ | x ≤ ۱}')} هر دو نامتناهی‌اند، ولی ${L('A∩B = {۱}')} فقط یک عضو دارد.`],
+['تمرین ۵ — ℝ منهای ۳','مجموعهٔ ℝ−{۳} را روی محور نشان بده و به‌صورت اجتماع دو بازه بنویس.',`روی محور همهٔ نقطه‌ها رنگ می‌شوند، جز ۳ که دایرهٔ توخالی دارد.<br>${L('ℝ − {۳} = (−∞، ۳) ∪ (۳، +∞)')}`]]],
+['درس دوم: متمم یک مجموعه',[
+['تمرین ۱ — متمم در ℝ','متمم چهار مجموعه را بنویس و روی محور نشان بده.',`<b>الف)</b> ${L('A = [−۲، ۳)')} ⇒ ${L('A′ = (−∞، −۲) ∪ [۳، +∞)')}<br><b>ب)</b> ${L('B = {۰، ۱، ۲، ...}')} ⇒ ${L('B′ = ℝ − W')}، یعنی همهٔ حقیقی‌ها به‌جز ${L('۰، ۱، ۲، ...')}<br><b>پ)</b> ${L('C = (۰، +∞)')} ⇒ ${L('C′ = (−∞، ۰]')}<br><b>ت)</b> ${L('D = (−∞، ۱]')} ⇒ ${L('D′ = (۱، +∞)')}`],
+['تمرین ۲ — متمم در ℕ','مثال‌هایی با مجموعهٔ مرجع ℕ.',`<b>الف)</b> A = اعداد طبیعی زوج؛ A′ = اعداد طبیعی فرد. هر دو نامتناهی‌اند.<br><b>ب)</b> ${L('B = {x∈ℕ | x > ۳}')}؛ ${L('B′ = {۱، ۲، ۳}')} متناهی است.<br><b>پ)</b> ${L('C = {۱، ۲، ۳}')} ⇒ ${L('C′ = {۴، ۵، ۶، ...}')} که نامتناهی است؛ چون ℕ نامتناهی است و C فقط سه عضو دارد.`],
+['تمرین ۳ — پیدا کردن n(B)','n(A)=۱۵، n(A∩B)=۵ و n(A∪B)=۳۰.',`${L('n(A∪B) = n(A) + n(B) − n(A∩B)')}<br>${L('۳۰ = ۱۵ + n(B) − ۵')} ⇒ ${L('n(B) = ۲۰')}`],
+['تمرین ۴ — چهار شمارش','n(U)=۱۰۰، n(A)=۶۰، n(B)=۴۰ و n(A∩B)=۲۰.',`<b>الف)</b> ${L('n(A∪B) = ۶۰ + ۴۰ − ۲۰ = ۸۰')}<br><b>ب)</b> ${L("n(A∩B′) = ۶۰ − ۲۰ = ۴۰")}<br><b>پ)</b> ${L("n(A′∩B) = ۴۰ − ۲۰ = ۲۰")}<br><b>ت)</b> ${L("n(A′∩B′) = ۱۰۰ − ۸۰ = ۲۰")}`],
+['تمرین ۵ — سرود و تئاتر','کلاس ۳۱ نفره؛ ۱۴ نفر سرود، ۱۹ نفر تئاتر و ۵ نفر هر دو.',`<b>الف)</b> فقط سرود: ${L('۱۴ − ۵ = ۹')} نفر.<br><b>ب)</b> عضو حداقل یکی: ${L('۱۴ + ۱۹ − ۵ = ۲۸')}؛ پس عضو هیچ‌کدام: ${L('۳۱ − ۲۸ = ۳')} نفر.`],
+['تمرین ۶ — نظرسنجی فروشگاه','۱۱۰ مشتری؛ ۷۰ نفر شرکت A، ۵۷ نفر شرکت B و ۳۲ نفر هر دو.',`<b>الف)</b> دست‌کم یکی: ${L('۷۰ + ۵۷ − ۳۲ = ۹۵')}<br><b>ب)</b> فقط A: ${L('۷۰ − ۳۲ = ۳۸')}<br><b>پ)</b> دقیقاً یکی: فقط A برابر ۳۸ و فقط B برابر ${L('۵۷ − ۳۲ = ۲۵')}؛ جمع ${L('۶۳')}<br><b>ت)</b> هیچ‌کدام: ${L('۱۱۰ − ۹۵ = ۱۵')}`]]],
+['درس سوم: الگو و دنباله',[
+['تمرین ۱ — الگوی کاشی','شکل‌ها به‌ترتیب ۱، ۲ و ۳ کاشی سفید و ۶، ۸ و ۱۰ کاشی تیره دارند.',`<b>الف)</b> شکل چهارم: ۴ کاشی سفید و ۱۲ کاشی تیره.<br><b>ب)</b> ${L('۶، ۸، ۱۰، ۱۲، ۱۴، ۱۶، ۱۸')}<br><b>پ)</b> هر مرحله ۲ کاشی تیره بیشتر دارد و مرحلهٔ اول ۶ است: ${L('tₙ = ۲n + ۴')}<br><b>ت)</b> برای ۱۰۰ کاشی سفید، n=۱۰۰: ${L('۲×۱۰۰ + ۴ = ۲۰۴')} کاشی تیره.<br><b>ث)</b> ${L('۲n + ۴ = ۵۰')} ⇒ ${L('n = ۲۳')} که عدد طبیعی است؛ پس بله، شکل ۲۳ام با ۲۳ کاشی سفید.`],
+['تمرین ۲ — الگوی نقطه','شکل‌های ۱ تا ۳ به‌ترتیب ۱، ۶ و ۱۵ نقطه دارند.',`<b>الف)</b> ${L('۱، ۶، ۱۵، ۲۸، ۴۵، ۶۶')}<br><b>ب)</b> تفاضل‌ها ۵، ۹، ۱۳ و ... هستند و تفاضل دوم ثابت ۴ است، پس جمله درجه دوم با ضریب ${L('n²')} برابر ۲ است. با جایگذاری: ${L('tₙ = ۲n² − n')}<br><b>پ)</b> شکل دهم: ${L('۲×۱۰۰ − ۱۰ = ۱۹۰')} نقطه.`],
+['تمرین ۳ — چهار جملهٔ اول','برای هر جملهٔ عمومی چهار جمله بنویس.',`<b>الف)</b> ${L('aₙ = ۴n')}: ${L('۴، ۸، ۱۲، ۱۶')} (n دستهٔ ۴تایی نقطه)<br><b>ب)</b> ${L('bₙ = ۳n + ۱')}: ${L('۴، ۷، ۱۰، ۱۳')}<br><b>پ)</b> ${L('cₙ = n²')}: ${L('۱، ۴، ۹، ۱۶')} (مربع‌هایی با ضلع n)`],
+['تمرین ۴ — دنبالهٔ درجه دوم','جملهٔ عمومی دو دنباله را پیدا کن.',`<b>الف)</b> ${L('۵، ۸، ۱۳، ۲۰، ۲۹')}: تفاضل‌ها ۳، ۵، ۷ و تفاضل دوم ۲ است، پس ضریب ${L('n²')} برابر ۱ است. با دو جمله اول: ${L('tₙ = n² + ۴')}. (بررسی: n=۴ ⇒ ۲۰ ✓)<br><b>ب)</b> ${L('۵، ۱۲، ۲۲، ۳۵، ۵۱')}: تفاضل‌ها ۷، ۱۰، ۱۳ و تفاضل دوم ۳ است، پس ضریب ${L('n²')} برابر ${L('۳/۲')} است. با جمله‌های اول و دوم: ${L('tₙ = (۳n² + ۵n + ۲)/۲')}. (بررسی: n=۵ ⇒ ۵۱ ✓)`]]],
+['درس چهارم: دنباله‌های حسابی و هندسی',[
+['حسابی — تمرین ۱ (الف، ب، ت)','حسابی بودن را بررسی کن و جملهٔ ۲۱ام را بنویس.',`<b>الف)</b> ${L('۳، ۱۰، ۱۷، ۲۴، ...')}: حسابی با d=۷؛ ${L('a₂₁ = ۳ + ۲۰×۷ = ۱۴۳')}<br><b>ب)</b> ${L('۱، ۲، ۴، ۸، ...')}: حسابی نیست (تفاضل‌ها ثابت نیست؛ هندسی با r=۲ است).<br><b>ت)</b> ${L('۱، ۴، ۷، ۱۰، ...')}: حسابی با d=۳؛ ${L('a₂₁ = ۱ + ۲۰×۳ = ۶۱')}`],
+['حسابی — تمرین ۲','جملهٔ سوم ۲۰ و جملهٔ هفتم ۵۶.',`${L('۴d = ۵۶ − ۲۰ = ۳۶')} ⇒ ${L('d = ۹')}؛ ${L('a₁ = ۲۰ − ۲×۹ = ۲')}<br>دنباله: ${L('۲، ۱۱، ۲۰، ۲۹، ۳۸، ...')} و ${L('aₙ = ۹n − ۷')}`],
+['حسابی — تمرین ۳','جملهٔ اول ۳ و مجموع سه جملهٔ بعدی ۳۹.',`${L('(۳ + d) + (۳ + ۲d) + (۳ + ۳d) = ۹ + ۶d = ۳۹')} ⇒ ${L('d = ۵')}<br>دنباله: ${L('۳، ۸، ۱۳، ۱۸، ...')}`],
+['حسابی — تمرین ۵ (واسطه)','واسطهٔ حسابی بین ۵ و ۱۱، و بین ۲۰ و ۳۰.',`<b>الف)</b> ${L('(۵ + ۱۱)/۲ = ۸')}<br><b>ب)</b> ${L('(۲۰ + ۳۰)/۲ = ۲۵')}<br><b>پ)</b> واسطهٔ حسابی دو عدد، میانگین آن دو عدد است.`],
+['حسابی — تمرین ۶ (پاپیروس رایند)','۱۰۰ قرص نان بین ۵ نفر با سهم‌های حسابی؛ یک‌سوم مجموع سه سهم بزرگ برابر مجموع دو سهم کوچک.',`سهم‌ها: ${L('a، a+d، a+۲d، a+۳d، a+۴d')}<br>مجموع: ${L('۵a + ۱۰d = ۱۰۰')} ⇒ ${L('a + ۲d = ۲۰')}<br>یک‌سوم سه سهم بزرگ: ${L('(۳a + ۹d)/۳ = a + ۳d')}؛ دو سهم کوچک: ${L('۲a + d')}<br>شرط: ${L('a + ۳d = ۲a + d')} ⇒ ${L('a = ۲d')}. پس ${L('۴d = ۲۰')} ⇒ ${L('d = ۵، a = ۱۰')}<br><b>سهم‌ها: ${L('۱۰، ۱۵، ۲۰، ۲۵، ۳۰')}</b> (بررسی: ${L('۲۰+۲۵+۳۰ = ۷۵')} و ${L('۷۵/۳ = ۲۵ = ۱۰ + ۱۵')} ✓)`],
+['هندسی — تمرین ۱ (الف، ت)','هندسی بودن را بررسی کن.',`<b>الف)</b> ${L('۷، ۲۸، ۱۱۲، ۴۴۸')}: نسبت هر جمله به قبلی ۴ است؛ هندسی با ${L('r = ۴')}.<br><b>ت)</b> ${L('۵، ۵، ۵، ۵، ...')}: هندسی با ${L('r = ۱')} (حسابی با d=۰ هم هست).`],
+['هندسی — تمرین ۳','درست یا نادرست؟ (مثال نقض)',`<b>الف)</b> «هر دنباله یا حسابی است یا هندسی»: نادرست. مثال نقض: ${L('۱، ۴، ۹، ۱۶، ...')} نه تفاضل ثابت دارد و نه نسبت ثابت.<br><b>ب)</b> «دنباله‌ای نیست که هم حسابی باشد هم هندسی»: نادرست. مثال نقض: ${L('۵، ۵، ۵، ...')}`],
+['هندسی — تمرین ۴ (دوچرخه)','قیمت ۵۰۰ هزار تومان، هر سال ۲۰٪ کاهش.',`هر سال قیمت ضرب در ${L('۰٫۸')} می‌شود.<br><b>الف)</b> ${L('۵۰۰ × ۰٫۸³ = ۵۰۰ × ۰٫۵۱۲ = ۲۵۶')} هزار تومان.<br><b>ب)</b> ${L('aₙ = ۵۰۰ × (۰٫۸)ⁿ')} هزار تومان.`],
+['هندسی — تمرین ۵','حاصل‌ضرب بیست جملهٔ اول ۲، ۴، ۸، ... .',`جمله‌ها ${L('۲¹، ۲²، ...، ۲²⁰')} هستند. حاصل‌ضرب: ${L('۲^(۱+۲+...+۲۰) = ۲^۲۱۰')}`],
+['هندسی — تمرین ۶','جملهٔ سوم ۱۲ و جملهٔ ششم ۹۶.',`${L('r³ = ۹۶/۱۲ = ۸')} ⇒ ${L('r = ۲')}؛ ${L('a₁ = ۱۲/۴ = ۳')}<br>دنباله: ${L('۳، ۶، ۱۲، ۲۴، ۴۸، ۹۶، ...')} و ${L('aₙ = ۳ × ۲^(n−۱)')}`],
+['هندسی — تمرین ۷ (تلفات جاده‌ای)','از ۱۶۷۷۸ نفر در ۱۴۰۰ با ۳٪ کاهش سالانه.',`<b>الف)</b> هر سال ضرب در ${L('۰٫۹۷')}:<br>۱۴۰۱: ۱۶٬۲۷۵ — ۱۴۰۲: ۱۵٬۷۸۶ — ۱۴۰۳: ۱۵٬۳۱۳ — ۱۴۰۴: ۱۴٬۸۵۳ — ۱۴۰۵: ۱۴٬۴۰۸ (گردشده)<br><b>ب)</b> دنبالهٔ هندسی با قدرنسبت ${L('۰٫۹۷')}.`]]]
+]];
+const SOLPEND=[['درس اول: تمرین ۴ و ۶ (نشانه‌های اجتماع و اشتراک و جهت زیرمجموعه بودن در متن کتاب خوانا نبود)','درس سوم: تمرین ۳ بند «ت»','حسابی: تمرین ۱ بندهای «پ»، «ث» و «ج»؛ تمرین ۴ (شکل)','هندسی: تمرین ۱ بندهای «ب» و «پ»؛ تمرین ۲']];
+
+SOL[1]=[
+['درس اول: نسبت‌های مثلثاتی',[
+['تمرین ۱ — درخت و سایه','قد علی ۱٫۵ متر و سایه‌اش ۰٫۵ متر؛ سایهٔ درخت ۳ متر است.',`زاویهٔ تابش خورشید در هر دو یکی است: ${L('tan θ = ۱٫۵/۰٫۵ = ۳')}<br>${L('h/۳ = ۳')} ⇒ ${L('h = ۹')} متر.`],
+['تمرین ۲ — شش‌ضلعی منتظم','ضلع شش‌ضلعی ۳ سانتی‌متر است.',`شش‌ضلعی از ۶ مثلث متساوی‌الاضلاع با ضلع ۳ ساخته می‌شود. مساحت هر مثلث: ${L('½ × ۳ × ۳ × sin ۶۰° = ۹√۳/۴')}<br>مساحت کل: ${L('۶ × ۹√۳/۴ = ۲۷√۳/۲ ≈ ۲۳٫۴')} سانتی‌متر مربع.`],
+['تمرین ۳ — فرود هواپیما','ارتفاع ۲ کیلومتر، زاویهٔ ۱۳° و tan ۱۳° ≈ ۰٫۲۳.',`فاصلهٔ افقی تا نقطهٔ فرود: ${L('x = ۲ / tan ۱۳° ≈ ۲ / ۰٫۲۳ ≈ ۸٫۷')} کیلومتر.`],
+['تمرین ۴ — مساحت با سینوس','دو ضلع ۵ و ۳ سانتی‌متر با زاویهٔ بین آن‌ها ۷۵° و sin ۷۵° ≈ ۰٫۹۶.',`${L('S = ½ × ۵ × ۳ × ۰٫۹۶ = ۷٫۲')} سانتی‌متر مربع.`],
+['تمرین ۵ — مثلث متساوی‌الساقین','دو ساق ۳ سانتی‌متر و دو زاویهٔ قاعده ۳۰° است.',`زاویهٔ رأس ${L('۱۸۰° − ۶۰° = ۱۲۰°')}.<br>${L('S = ½ × ۳ × ۳ × sin ۱۲۰° = ۹٫۴ × (√۳/۲) = ۹√۳/۴ ≈ ۳٫۹')} سانتی‌متر مربع.`]]],
+['درس دوم: دایرهٔ مثلثاتی',[
+['تمرین ۱ — ربع هر زاویه','زاویه‌های ۱۸۵°، ‎−۱۳۵°، ۲۲۵° و ۲۷۰° را روی دایره نشان بده.',`${L('۱۸۵°')}: بین ۱۸۰° و ۲۷۰°، ربع سوم.<br>${L('−۱۳۵°')} هم‌ارز ${L('۲۲۵°')}: ربع سوم.<br>${L('۲۲۵°')}: ربع سوم.<br>${L('۲۷۰°')}: روی محور (زاویهٔ مرزی) و در هیچ ربعی نیست.`],
+['تمرین ۲ — بقیهٔ نسبت‌ها','الف) cos α = √۷/۳ و α در ربع چهارم. ب) sin β = −۱/۲ و β در ربع سوم.',`<b>الف)</b> در ربع چهارم sin منفی است: ${L('sin α = −√(۱ − ۷/۹) = −√۲/۳')}<br>${L('tan α = sin/cos = −√۲/√۷ = −√۱۴/۷')} و ${L('cot α = −√۱۴/۲')}<br><b>ب)</b> در ربع سوم cos منفی است: ${L('cos β = −√(۱ − ۱/۴) = −√۳/۲')}<br>${L('tan β = (−۱/۲)/(−√۳/۲) = √۳/۳')} و ${L('cot β = √۳')}`],
+['تمرین ۳ — هم‌علامت بودن tan و sin','tan θ و sin θ هم‌علامت‌اند.',`${L('tan θ = sin θ / cos θ')} است؛ پس هم‌علامت بودن tan و sin یعنی cos مثبت است. بنابراین θ در ربع اول یا ربع چهارم است.`],
+['تمرین ۴ — حدود زاویه','الف) sin θ > ۰ و cos θ > ۰. ب) sin θ < ۰ و cos θ > ۰.',`<b>الف)</b> هر دو مثبت: ربع اول، ${L('۰° < θ < ۹۰°')}<br><b>ب)</b> sin منفی و cos مثبت: ربع چهارم، ${L('۲۷۰° < θ < ۳۶۰°')}`],
+['تمرین ۵ — ضرب sin و cos','علامت حاصل‌ضرب cos α × sin α داده شده؛ α در کدام ربع‌ها می‌تواند باشد؟',`اگر حاصل‌ضرب <b>مثبت</b> باشد، sin و cos هم‌علامت‌اند: ربع اول (هر دو مثبت) یا ربع سوم (هر دو منفی).<br>اگر حاصل‌ضرب <b>منفی</b> باشد، دو نسبت مخالف‌علامت‌اند: ربع دوم یا ربع چهارم.<br><i>علامت نامساوی در متن PDF مطمئن خوانده نشد؛ با علامت کتاب خودت یکی از این دو حالت را بردار.</i>`],
+['تمرین ۶ — cot و tan','زاویه‌ای با cot α < tan α و زاویه‌ای با tan β < cot β پیدا کن.',`${L('α = ۶۰°')}: ${L('cot = √۳/۳ ≈ ۰٫۵۸')} کوچک‌تر از ${L('tan = √۳ ≈ ۱٫۷۳')} است.<br>${L('β = ۳۰°')}: ${L('tan = √۳/۳')} کوچک‌تر از ${L('cot = √۳')} است.<br>نتیجه: در ربع اول، بعد از ۴۵° مقدار tan از cot بیشتر است و قبل از ۴۵° مقدار cot از tan بیشتر.`],
+['تمرین ۷ — sin و cos','در تمرین ۶ به‌جای tan و cot به‌ترتیب sin و cos بگذار.',`${L('cos α < sin α')}: ${L('α = ۶۰°')} (${L('cos = ۰٫۵')} و ${L('sin ≈ ۰٫۸۷')})<br>${L('sin β < cos β')}: ${L('β = ۳۰°')} (${L('sin = ۰٫۵')} و ${L('cos ≈ ۰٫۸۷')})<br>نتیجه: در ربع اول، بعد از ۴۵° مقدار sin از cos بیشتر است و قبل از ۴۵° مقدار cos از sin بیشتر.`],
+['تمرین ۸ — معادلهٔ خط ۴۵°','خطی با زاویهٔ ۴۵° نسبت به جهت مثبت محور x‌ها که از نقطهٔ (۰، ۲) می‌گذرد.',`شیب: ${L('tan ۴۵° = ۱')}. عرض از مبدأ ۲ است: ${L('y = x + ۲')}`],
+['تمرین ۹ — خط l','زاویهٔ ۱۲۰° با جهت مثبت محور x‌ها و عرض از مبدأ ‎−۳.',`شیب: ${L('tan ۱۲۰° = −tan ۶۰° = −√۳')}<br>${L('y = −√۳ x − ۳')}`]]],
+['درس سوم: روابط بین نسبت‌های مثلثاتی',[
+['تمرین ۱','α در ربع دوم و cos α = ‎−۳/۵.',`${L('sin α = √(۱ − ۹/۲۵) = ۴/۵')} (در ربع دوم مثبت)<br>${L('tan α = (۴/۵)/(−۳/۵) = −۴/۳')} و ${L('cot α = −۳/۴')}`],
+['تمرین ۳','sin ۱۳۵° = √۲/۲.',`${L('cos ۱۳۵° = −√(۱ − ۱/۲) = −√۲/۲')} (ربع دوم)<br>${L('tan ۱۳۵° = −۱')} و ${L('cot ۱۳۵° = −۱')}`],
+['تمرین ۴','tan ۲۴۰° = √۳.',`زاویهٔ ۲۴۰° در ربع سوم است، پس sin و cos منفی‌اند. از ${L('۱ + tan² = ۱/cos²')}: ${L('cos² = ۱/۴')} و ${L('cos ۲۴۰° = −۱/۲')}<br>${L('sin ۲۴۰° = tan × cos = −√۳/۲')} و ${L('cot ۲۴۰° = ۱/√۳ = √۳/۳')}`],
+['تمرین ۵ — عرض رودخانه','sin ۲۰° ≈ ۰٫۳۴، BC = ۲۰۰ متر و زاویهٔ ۲۰° در نقطهٔ B (در C زاویهٔ قائمه فرض شده است).',`${L('cos ۲۰° = √(۱ − ۰٫۳۴²) ≈ ۰٫۹۴')}<br>${L('tan ۲۰° ≈ ۰٫۳۴/۰٫۹۴ ≈ ۰٫۳۶۲')}<br>عرض رودخانه: ${L('AC = BC × tan ۲۰° ≈ ۲۰۰ × ۰٫۳۶۲ ≈ ۷۲٫۳')} متر (با گردکردن، حدود ۷۲ متر).`]]]
+];
+SOLPEND[1]=['درس سوم: تمرین ۲ و ۶ (متن کسرها خوانا نبود)'];
+SOL[2]=[
+['درس اول: ریشه و توان',[
+['تمرین ۴ — مقایسهٔ ∛a با a','الف) a مثبت و ∛a > a. ب) ∛a = a. پ) a مثبت و ∛a < a. ت) همین حالت‌ها (الف و پ) برای a منفی.',`<b>الف)</b> ${L('۰ < a < ۱')} (مثلاً ${L('∛(۱/۸) = ۱/۲ > ۱/۸')})<br><b>ب)</b> ${L('a = ۰')} یا ${L('a = ۱')} یا ${L('a = −۱')}<br><b>پ)</b> ${L('a > ۱')} (مثلاً ${L('∛۸ = ۲ < ۸')})<br><b>ت)</b> برای a منفی: ${L('∛a > a')} وقتی ${L('a < −۱')} (مثلاً ${L('∛(−۸) = −۲ > −۸')})؛ و ${L('∛a < a')} وقتی ${L('−۱ < a < ۰')} (مثلاً ${L('∛(−۱/۸) = −۱/۲ < −۱/۸')}).`]]],
+['درس دوم: ریشهٔ n‌ام',[
+['تمرین ۳ — اثبات (ⁿ√a)ⁿ = a','با توجه به تعریف ریشهٔ n‌ام.',`فرض کنیم ${L('b = ⁿ√a')}. طبق تعریف، ${L('bⁿ = a')}. جایگذاری b: ${L('(ⁿ√a)ⁿ = a')}. ∎`],
+['تمرین ۴ — آیا ⁿ√(a+b) = ⁿ√a + ⁿ√b؟','n را ۲، ۳ یا ۴ بگیر و عدد بگذار.',`نه، برقرار نیست. مثال: ${L('n = ۲، a = ۹، b = ۱۶')}: ${L('√(۹+۱۶) = ۵')} ولی ${L('√۹ + √۱۶ = ۳ + ۴ = ۷')}.<br>مثال دیگر: ${L('n = ۳، a = b = ۸')}: ${L('∛۱۶ ≈ ۲٫۵۲')} ولی ${L('∛۸ + ∛۸ = ۴')}.`],
+['تمرین ۶ — ⁿ√(a/b) = ⁿ√a / ⁿ√b','الف) مثالی که تساوی برقرار باشد. ب) مثالی که برقرار نباشد.',`<b>الف)</b> ${L('n = ۳، a = ۸، b = ۲۷')}: ${L('∛(۸/۲۷) = ۲/۳')} و ${L('∛۸ / ∛۲۷ = ۲/۳')}<br><b>ب)</b> ${L('n = ۲، a = −۴، b = −۹')}: سمت چپ ${L('√(۴/۹) = ۲/۳')} تعریف‌شده است، ولی سمت راست ${L('√(−۴)')} و ${L('√(−۹)')} معنا ندارد؛ پس تساوی برقرار نیست.`]]],
+['درس سوم: توان‌های گویا',[
+['تمرین ۱ — موارد خوانا','توان کسری را به رادیکال بنویس و حاصل را بیاب.',`${L('۱۶^(۱/۲) = √۱۶ = ۴')}<br>${L('۵^(۱/۲) = √۵')}<br>${L('۳^(۱/۳) × ۳^(۲/۳) = ۳^(۱/۳+۲/۳) = ۳')}<br>${L('۱۲۵^(−۲/۳) = ۱/(∛۱۲۵)² = ۱/۲۵')}<br>${L('۳۲^(۱/۵) = ⁵√۳۲ = ۲')}`],
+['تمرین ۳ — a=۶۴','مقدار '+L('aʳ / aˢ')+' و '+L('aʳ⁻ˢ')+' را برای a=۶۴، r=۱/۲ و s=۱/۳ مقایسه کن.',`${L('۶۴^(۱/۲)/۶۴^(۱/۳) = ۸/۴ = ۲')}<br>${L('۶۴^(۱/۲ − ۱/۳) = ۶۴^(۱/۶) = ۲')}<br>دو مقدار برابرند: ${L('aʳ / aˢ = aʳ⁻ˢ')}.`]]],
+['درس چهارم: عبارت‌های جبری',[
+['تمرین ۱ (الف، ب) — تجزیه','تجزیهٔ تا حد ممکن.',`<b>الف)</b> ${L('x⁴ − y⁴ = (x² − y²)(x² + y²) = (x − y)(x + y)(x² + y²)')}<br><b>ب)</b> ${L('x⁶ − y⁶ = (x³ − y³)(x³ + y³)')}<br>${L('= (x − y)(x² + xy + y²)(x + y)(x² − xy + y²)')}`]]]
+];
+SOLPEND[2]=['درس اول: تمرین ۱، ۲، ۳، ۵، ۶، ۷','درس دوم: تمرین ۱، ۲، ۵','درس سوم: تمرین ۲، ۴ و بقیهٔ تمرین ۱','درس چهارم: تمرین ۱ (پ و ت)، ۲، ۳، ۴ و ۵. دلیل: فرمول‌ها در متن خراب بودند.'];
+SOL[3]=[
+['درس اول: معادلهٔ درجه دوم',[
+['تمرین ۱ — به روش تجزیه','چهار معادله.',`<b>۱)</b> ${L('x² − ۱۱x + ۱۰ = ۰')} ⇒ ${L('(x−۱)(x−۱۰) = ۰')} ⇒ x = ۱ یا ۱۰<br><b>۲)</b> ${L('۵t² = ۲۰')} ⇒ ${L('t² = ۴')} ⇒ t = ۲ یا −۲<br><b>۳)</b> ${L('۵a² − ۷a = ۲a(a−۳)')} ⇒ ${L('۵a² − ۷a = ۲a² − ۶a')} ⇒ ${L('۳a² − a = ۰')} ⇒ ${L('a(۳a − ۱) = ۰')} ⇒ a = ۰ یا ۱/۳<br><b>۴)</b> ${L('۴k² − ۱۲k + ۸ = ۰')} ⇒ ${L('k² − ۳k + ۲ = ۰')} ⇒ k = ۱ یا ۲`],
+['تمرین ۲ — ریشه‌گیری','چهار معادله.',`<b>۱)</b> ${L('n² = ۲۸')} ⇒ ${L('n = ±۲√۷')}<br><b>۲)</b> ${L('x² = ۳ − ۱۲ = −۹')}: جواب حقیقی ندارد.<br><b>۳)</b> ${L('(۳t−۲)² = ۴')} ⇒ ${L('۳t − ۲ = ±۲')} ⇒ t = ۴/۳ یا t = ۰<br><b>۴)</b> ${L('۳ − ۳k = ۶k² − ۳k')} ⇒ ${L('۶k² = ۳')} ⇒ ${L('k² = ۱/۲')} ⇒ ${L('k = ±√۲/۲')}`],
+['تمرین ۳ — مربع کامل','چهار معادله.',`<b>۱)</b> ${L('x² − ۶x + ۹ = ۱۶')} ⇒ ${L('(x−۳)² = ۱۶')} ⇒ x = ۷ یا −۱<br><b>۲)</b> ${L('(s − ۳/۲)² = ۹/۴ − ۳ = −۳/۴')}: جواب ندارد.<br><b>۳)</b> ${L('(r+۲)² = ۰')} ⇒ r = −۲ (ریشهٔ مضاعف)<br><b>۴)</b> ${L('a² + ۵a/۲ = ۳/۲')} ⇒ ${L('(a + ۵/۴)² = ۴۹/۱۶')} ⇒ ${L('a + ۵/۴ = ±۷/۴')} ⇒ a = ۱/۲ یا a = −۳`],
+['تمرین ۴ (۱ و ۲) — فرمول کلی','دو معادله.',`<b>۱)</b> ${L('۴x² − ۱۳x + ۳ = ۰')}: ${L('Δ = ۱۶۹ − ۴۸ = ۱۲۱')} ⇒ ${L('x = (۱۳ ± ۱۱)/۸')} ⇒ x = ۳ یا ۱/۴<br><b>۲)</b> ${L('r − r² = ۳')} ⇒ ${L('r² − r + ۳ = ۰')}: ${L('Δ = ۱ − ۱۲ = −۱۱ < ۰')} پس جواب حقیقی ندارد.`],
+['تمرین ۵ (۱ تا ۳) — روش دلخواه','سه معادله.',`<b>۱)</b> ${L('۲x² = ۲۵۰')} ⇒ ${L('x² = ۱۲۵')} ⇒ ${L('x = ±۵√۵')}<br><b>۲)</b> ${L('(z − ۳)² = ۰')} ⇒ z = ۳<br><b>۳)</b> ${L('۴a² + ۳a − ۱ = ۰')} ⇒ ${L('(۴a − ۱)(a + ۱) = ۰')} ⇒ a = ۱/۴ یا a = −۱`],
+['تمرین ۶ — دو عدد فرد متوالی','مجموع مربعاتشان ۲۹۰ است.',`${L('x² + (x+۲)² = ۲۹۰')} ⇒ ${L('x² + ۲x − ۱۴۳ = ۰')} ⇒ ${L('(x+۱۳)(x−۱۱) = ۰')}<br>اعداد ${L('۱۱ و ۱۳')} یا ${L('−۱۳ و −۱۱')}.`],
+['تمرین ۷ — مستطیل','طول ۳ سانتی‌متر بیشتر از ۴ برابر عرض و مساحت ۴۵.',`${L('w(۴w + ۳) = ۴۵')} ⇒ ${L('۴w² + ۳w − ۴۵ = ۰')}: ${L('Δ = ۷۲۹')} ⇒ ${L('w = (−۳ + ۲۷)/۸ = ۳')}<br>ابعاد: عرض ۳ و طول ۱۵ سانتی‌متر.`],
+['تمرین ۸ — سن دو برادر','اختلاف سن ۴ سال و چهار سال دیگر حاصل‌ضرب سن‌ها ۶۰.',`اگر سن کوچک‌تر چهار سال دیگر x باشد: ${L('x(x+۴) = ۶۰')} ⇒ ${L('x² + ۴x − ۶۰ = ۰')} ⇒ ${L('(x+۱۰)(x−۶) = ۰')} ⇒ x = ۶<br>سن‌های فعلی: ${L('۲ و ۶')} سال.`],
+['تمرین ۹ — قاب عکس','عکس ۱۰×۱۵ در قابی با مساحت ۳۰۰ و حاشیهٔ برابر x.',`${L('(۱۰ + ۲x)(۱۵ + ۲x) = ۳۰۰')} ⇒ ${L('۴x² + ۵۰x − ۱۵۰ = ۰')} ⇒ ${L('۲x² + ۲۵x − ۷۵ = ۰')}<br>${L('Δ = ۱۲۲۵')} ⇒ ${L('x = (−۲۵ + ۳۵)/۴ = ۲٫۵')}<br>ابعاد قاب: ${L('۱۵ × ۲۰')} سانتی‌متر.`],
+['تمرین ۱۰ — لیگ والیبال','۴۵ بازی و هر دو تیم یک بار با هم بازی می‌کنند.',`${L('n(n−۱)/۲ = ۴۵')} ⇒ ${L('n² − n − ۹۰ = ۰')} ⇒ ${L('(n−۱۰)(n+۹) = ۰')} ⇒ n = ۱۰ تیم.<br>الگو: ${L('N = n(n−۱)/۲')}`],
+['تمرین ۱۱ — فشار خون','P = ۰٫۰۰۶s² − ۰٫۰۲s + ۱۲۰ و P = ۱۲۵.',`${L('۰٫۰۰۶s² − ۰٫۰۲s − ۵ = ۰')} ⇒ ضرب در ۱۰۰۰: ${L('۶s² − ۲۰s − ۵۰۰۰ = ۰')} ⇒ ${L('۳s² − ۱۰s − ۲۵۰۰ = ۰')}<br>${L('Δ = ۱۰۰ + ۳۰۰۰۰ = ۳۰۱۰۰')} ⇒ ${L('s = (۱۰ + ۱۷۳٫۵)/۶ ≈ ۳۰٫۶')} (ریشهٔ منفی قابل قبول نیست).<br>سن حدود ۳۱ سال است.`]]],
+['درس دوم: سهمی',[
+['تمرین ۱ (الف، ب، پ) — رسم سهمی','رأس و چند نقطه را بنویس.',`<b>الف)</b> ${L('y = −(x+۱)² − ۳')}: رأس ${L('(−۱، −۳)')}، رو به پایین. نقاط: ${L('(۰، −۴)')} و ${L('(−۲، −۴)')}. محور x را قطع نمی‌کند.<br><b>ب)</b> ${L('y = ۳x² − ۲')}: رأس ${L('(۰، −۲)')}، رو به بالا. نقاط: ${L('(۱، ۱)')} و ${L('(−۱، ۱)')}. با محور x: ${L('x = ±√(۲/۳)')}.<br><b>پ)</b> ${L('y = x − x²')}: ریشه‌ها ۰ و ۱؛ رأس ${L('(۱/۲، ۱/۴)')}، رو به پایین.`],
+['تمرین ۲ — خط تقارن','دو نقطهٔ (−۲، ۵) و (۰، ۵) روی یک سهمی‌اند.',`عرض‌ها برابرند، پس این دو نقطه نسبت به خط تقارن قرینه‌اند. خط تقارن از وسط آن‌ها می‌گذرد: ${L('x = (−۲ + ۰)/۲ = −۱')}`],
+['تمرین ۳ — معادلهٔ سهمی','عرض از مبدأ ۲ و برخورد با محور x در ‎−۱ و ۲.',`${L('y = a(x+۱)(x−۲)')}. برای x=۰: ${L('a(۱)(−۲) = ۲')} ⇒ ${L('a = −۱')}<br>${L('y = −(x+۱)(x−۲) = −x² + x + ۲')}<br>رأس: ${L('x = ۱/۲')} و ${L('y = ۹/۴')}؛ رأس ${L('(۱/۲، ۹/۴)')}، رو به پایین.`]]],
+];
+SOLPEND[3]=['درس اول: تمرین ۴ (بندهای ۳ و ۴) و تمرین ۵ (بند ۴)','درس دوم: تمرین ۱ بند «ت» و تمرین ۴','درس سوم (تعیین علامت): تمرین‌های این درس در متنی که به من رسید نبود'];
+
+SOL[3].push(['درس سوم: تعیین علامت',[
+['تمرین ۱ (الف تا ح) — جواب نامعادله‌ها','مجموعه جواب را به شکل بازه بنویس.',`<b>الف)</b> ${L('۱ < ۲x − ۳ ≤ ۳')} ⇒ ${L('۴ < ۲x ≤ ۶')} ⇒ ${L('(۲، ۳]')}<br><b>ب)</b> ${L('x+۱ ≤ ۵−x')} ⇒ ${L('x ≤ ۲')}؛ ${L('۵−x < ۲x+۳')} ⇒ ${L('x > ۲/۳')}. اشتراک: ${L('(۲/۳، ۲]')}<br><b>پ)</b> ${L('−۲ < (۵−x)/۲ < ۰')} ⇒ ${L('−۴ < ۵−x < ۰')} ⇒ ${L('۵ < x < ۹')}: ${L('(۵، ۹)')}<br><b>ت)</b> ریشهٔ صورت x=۲ و ریشهٔ مخرج x=−۱/۳ است. کسر وقتی صورت و مخرج هم‌علامت‌اند (یا صورت صفر است) نامنفی است: ${L('(−۱/۳، ۲]')} (مخرج صفر نمی‌شود، پس ‎−۱/۳ جزو جواب نیست)<br><b>ث)</b> ${L('x² + ۴ > ۰')} همیشه؛ پس باید ${L('x < ۰')}: ${L('(−∞، ۰)')}<br><b>ج)</b> مخرج ${L('x² − ۲x + ۲')} دلتای منفی دارد و همیشه مثبت است؛ پس ${L('x³ − x = x(x−۱)(x+۱) ≤ ۰')}. جدول علامت: برای ${L('x < −۱')} منفی، ${L('(−۱، ۰)')} مثبت، ${L('(۰، ۱)')} منفی، ${L('x > ۱')} مثبت. جواب: ${L('(−∞، −۱] ∪ [۰، ۱]')}<br><b>چ)</b> ${L('|۷ − ۲x| < ۱')} ⇒ ${L('−۱ < ۷−۲x < ۱')} ⇒ ${L('(۳، ۴)')}<br><b>ح)</b> ${L('|(x−۱)/۲ − ۱| ≥ ۳')} ⇒ ${L('(x−۱)/۲ − ۱ ≥ ۳')} یا ${L('≤ −۳')}. حالت اول: ${L('x ≥ ۹')}؛ حالت دوم: ${L('x ≤ −۳')}. جواب: ${L('(−∞، −۳] ∪ [۹، +∞)')}`],
+['تمرین ۲ — همواره مثبت','به ازای چه مقادیری از k عبارت x²+۳x+k همواره مثبت است؟',`ضریب ${L('x²')} مثبت است؛ پس باید ${L('Δ < ۰')}: ${L('۹ − ۴k < ۰')} ⇒ ${L('k > ۹/۴')}`],
+['تمرین ۳ — سهمی زیر محور','به ازای چه m سهمی y = mx² − mx − ۱ همواره پایین محور x‌هاست؟',`سهمی باید رو به پایین باشد (${L('m < ۰')}) و محور x را قطع نکند (${L('Δ < ۰')}): ${L('Δ = m² + ۴m < ۰')} ⇒ ${L('−۴ < m < ۰')}<br>اشتراک با ${L('m < ۰')}: ${L('m ∈ (−۴، ۰)')}`],
+['تمرین ۴ — پرتاب جسم','h = −۵t² + ۱۸t + ۱۳؛ چه زمانی ارتفاع از ۱۳ متر بیشتر است؟',`${L('−۵t² + ۱۸t + ۱۳ > ۱۳')} ⇒ ${L('t(۱۸ − ۵t) > ۰')} ⇒ ریشه‌ها ${L('t = ۰')} و ${L('t = ۳٫۶')}؛ ضریب ${L('t²')} منفی است، پس بین ریشه‌ها مثبت است.<br>جواب: ${L('۰ < t < ۳٫۶')} ثانیه.`],
+['تمرین ۵ — ضربان قلب','y = (۱۵/۸)x² − ۳۰x + ۲۰۰ و ۰ ≤ x ≤ ۸؛ چه زمانی ضربان بیشتر از ۱۱۰ است؟',`${L('(۱۵/۸)x² − ۳۰x + ۹۰ > ۰')} ⇒ ضرب در ${L('۸/۱۵')}: ${L('x² − ۱۶x + ۴۸ > ۰')} ⇒ ${L('(x−۴)(x−۱۲) > ۰')}<br>جواب نامعادله: ${L('x < ۴')} یا ${L('x > ۱۲')}. چون ${L('۰ ≤ x ≤ ۸')} است، فقط ${L('۰ ≤ x < ۴')} دقیقه قابل قبول است؛ ${L('x > ۱۲')} خارج از بازهٔ مسئله است و قابل قبول نیست.`],
+['کار در کلاس (۱ تا ۳)','نامعادلهٔ قدر مطلقی.',`<b>۱ الف)</b> ${L('|x/۳ + ۱| < ۲/۳')} ⇒ ${L('−۵/۳ < x/۳ < −۱/۳')} ⇒ ${L('(−۵، −۱)')}<br><b>۱ ب)</b> ${L('|۵ − ۲x| ≥ ۱')} ⇒ ${L('x ≤ ۲')} یا ${L('x ≥ ۳')}: ${L('(−∞، ۲] ∪ [۳، +∞)')}<br><b>۲)</b> مرکز بازهٔ (۱، ۹) برابر ۵ و شعاعش ۴ است: ${L('|x − ۵| < ۴')}<br><b>۳)</b> مرکز ۴٫۵ و شعاع ۱٫۵: ${L('|x − ۴٫۵| ≥ ۱٫۵')} یا ${L('|۲x − ۹| ≥ ۳')}`]]]);
+SOLPEND[3]=['درس اول: تمرین ۴ (بندهای ۳ و ۴) و تمرین ۵ (بند ۴)','درس دوم: تمرین ۱ بند «ت» و تمرین ۴'];
+
+SOL[4]=[
+['درس اول: مفهوم تابع و بازنمایی‌های آن',[
+['تمرین ۱ — کدام رابطه تابع است؟','شش رابطه.',`رابطه وقتی تابع است که به هر ورودی <b>دقیقاً یک</b> خروجی نسبت دهد.<br><b>الف)</b> ضلع مربع ⇒ محیط: تابع (${L('P = ۴a')}).<br><b>ب)</b> فرد ⇒ دمای بدن او در زمان معین: تابع.<br><b>پ)</b> فرد ⇒ گروه خونی: تابع.<br><b>ت)</b> دانش‌آموز ⇒ دوستانش: تابع نیست (ممکن است چند دوست داشته باشد).<br><b>ث)</b> عدد ⇒ ریشه‌های دوم: تابع نیست (عدد مثبت دو ریشهٔ دوم دارد؛ مثلاً ${L('۴ ← ۲ و −۲')}).<br><b>ج)</b> عدد ⇒ ریشهٔ سوم: تابع (هر عدد یک ریشهٔ سوم دارد).`],
+['تمرین ۲ — رابطه از A به B','A={a، b، c} و B={۱، ۲}.',`<b>الف)</b> دو تابع: ${L('f = {(a،۱)، (b،۱)، (c،۲)}')} و ${L('g = {(a،۲)، (b،۲)، (c،۱)}')}<br><b>ب)</b> دو رابطهٔ غیرتابع: ${L('r₁ = {(a،۱)، (a،۲)، (b،۱)، (c،۲)}')} (a دو خروجی دارد) و ${L('r₂ = {(a،۱)، (b،۲)}')} (c خروجی ندارد).<br><b>پ)</b> در نمودار پیکانی، از هر عضو A باید دقیقاً یک پیکان به B برود (برای تابع)؛ در r₁ از a دو پیکان و در r₂ از c هیچ پیکانی نمی‌رود.`],
+['تمرین ۳ — کدام مجموعه تابع است؟','شش مجموعهٔ زوج مرتب.',`<b>f)</b> ${L('{(۲،۱)، (۳،−۵)، (۳،۷)}')}: ورودی ۳ دو خروجی دارد؛ تابع نیست.<br><b>g)</b> ${L('{(۰،۱)، (۳/۵،۱)، (−۵،۱)، (۸،۱)}')}: ورودی‌ها متفاوت‌اند؛ تابع است (خروجی‌ها می‌توانند تکراری باشند).<br><b>h)</b> ${L('{(۲،۳)، (۳،۲)، (۱،۱)}')}: تابع.<br><b>k)</b> ${L('{(۲،۵)}')}: تابع.<br><b>r)</b> ${L('{(۲،۰)، (−۷،۰)}')}: تابع.<br><b>l)</b> ${L('{(۱،۲)، (۲،۴)، (۳،۶)، ...}')}: تابع (${L('l(x) = ۲x')} روی اعداد طبیعی).`],
+['تمرین ۴ — تابع بین مجموعه‌های غیرعددی','فعالیت باز.',`مثال: ${L('A = {گربه، سگ، مرغ}')} و ${L('B = {چهارپا، پرنده}')}. هر عضو A را به گروه خودش وصل کن: گربه و سگ به «چهارپا» و مرغ به «پرنده». از هر عضو A فقط یک پیکان خارج می‌شود، پس تابع است.<br>می‌توانی دو تابع دیگر هم بسازی، مثلاً همه را به «پرنده» ببری، یا گربه را به «پرنده» و بقیه را به «چهارپا». جواب‌ها آزادند؛ شرط فقط همان یک پیکان از هر عضو A است.`]]],
+['درس دوم: دامنه و برد توابع',[
+['تمرین ۱ — دامنه و برد','سه نمودار: پیکانی و دو نمودار نقطه‌ای.',`<b>نمودار پیکانی:</b> ${L('۲→۴، ۱→۱، ۰→۰، −۱→۱، −۲→۴')}: تابع است. دامنه ${L('{−۲، −۱، ۰، ۱، ۲}')} و برد ${L('{۰، ۱، ۴}')}.<br><b>نمودار نقطه‌ایِ وسط:</b> نقطه‌ها ${L('(۱،۱)، (۲،۱)، (۲،۲)، (۲،۳)، (۳،۱)، (۴،۱)')}: ورودی ۲ سه خروجی دارد؛ تابع نیست.<br><b>نمودار نقطه‌ایِ دیگر:</b> نقطه‌ها ${L('(۱،۲)، (۲،۴)، (۳،۴)، (۴،۴)')}: تابع است. دامنه ${L('{۱، ۲، ۳، ۴}')} و برد ${L('{۲، ۴}')}.`],
+['تمرین ۲ — مثال بزن','پنج مثال با ویژگی‌های خواسته‌شده.',`<b>الف)</b> دامنه دو عضوی: ${L('{(۱،۳)، (۲،۵)}')}<br><b>ب)</b> برد یک عضوی: ${L('{(۱،۴)، (۲،۴)، (۳،۴)}')}<br><b>پ)</b> دامنه یک عضوی: ${L('{(۷،۲)}')}<br><b>ت)</b> دامنه نامتناهی و برد یک عضوی: ${L('f(x) = ۳')} روی ℝ (برد {۳})<br><b>ث)</b> دامنه و برد نامتناهی: ${L('f(x) = x')} روی ℝ`],
+['تمرین ۳ — تابع f(x)=۲x','جدول را کامل کن و نمودار بکش.',`<b>الف)</b> دامنهٔ ${L('{۱، ۲، ۳، ۴}')}: برد ${L('{۲، ۴، ۶، ۸}')} (چهار نقطهٔ جدا از هم روی خط y=۲x).<br><b>ب)</b> دامنه ℝ: برد ℝ (کل خط y=۲x).<br><b>پ)</b> دامنهٔ ${L('[۲، ۳]')}: برد ${L('[۴، ۶]')} (پاره‌خط از (۲،۴) تا (۳،۶)).<br><b>ت)</b> دامنهٔ اعداد حقیقی نامنفی: برد ${L('[۰، +∞)')} (نیم‌خط از مبدأ).`]]],
+['درس سوم: انواع تابع',[
+['تمرین ۱ — f(x)=۳x−۱','دامنه {۵، ۰، ۱/۲}.',`${L('f(۵) = ۱۴')}، ${L('f(۰) = −۱')}، ${L('f(۱/۲) = ۱/۲')}<br>زوج‌های مرتب: ${L('{(۵،۱۴)، (۰،−۱)، (۱/۲،۱/۲)}')}؛ برد: ${L('{−۱، ۱/۲، ۱۴}')}.<br>اگر دامنه ℝ باشد، نمودار کل خط ${L('y = ۳x − ۱')} است و برد هم ℝ می‌شود.`],
+['تمرین ۲ — دامنه و برد از روی نمودار','شش نمودار.',`<b>الف)</b> پاره‌خط از (۰،۲) تا (۵،۶): دامنه ${L('[۰، ۵]')}، برد ${L('[۲، ۶]')}؛ ضابطه: ${L('f(x) = (۴/۵)x + ۲، ۰ ≤ x ≤ ۵')}<br><b>ب)</b> نیم‌دایره از (−۴،۰) تا (۴،۰) با اوج (۰،۴): دامنه ${L('[−۴، ۴]')}، برد ${L('[۰، ۴]')}<br><b>پ)</b> نقطه‌های ${L('(−۳،۲)، (−۲،۱)، (−۱،۰)، (۰،−۳)، (۱،۱)، (۲،۰)، (۳،−۲)')}: دامنه ${L('{−۳، −۲، −۱، ۰، ۱، ۲، ۳}')}، برد ${L('{−۳، −۲، ۰، ۱، ۲}')}<br><b>ت)</b> سهمی از (−۱،−۵) تا (۴،۰) با رأس (۲،۴): دامنه ${L('[−۱، ۴]')}، برد ${L('[−۵، ۴]')}<br><b>ث)</b> سهمی رو به پایین با رأس (۰،۳): دامنه ℝ، برد ${L('(−∞، ۳]')}<br><b>ج)</b> خط شکسته از (−۲،۲) به (۰،−۱) و سپس به (۸،۷): دامنه ${L('[−۲، ۸]')}، برد ${L('[−۱، ۷]')}<br><b>نمایش جبری (الف):</b> ${L('f(x) = (۴/۵)x + ۲')} برای ${L('۰ ≤ x ≤ ۵')}<br><b>نمایش جبری (ج):</b> شیب ضلع چپ ${L('(−۱−۲)/(۰+۲) = −۳/۲')} و ضلع راست ${L('(۷+۱)/۸ = ۱')}: ${L('f(x) = −(۳/۲)x − ۱')} برای ${L('−۲ ≤ x ≤ ۰')} و ${L('f(x) = x − ۱')} برای ${L('۰ ≤ x ≤ ۸')}`],
+['تمرین ۳ — درست یا نادرست','چهار گزاره.',`<b>الف)</b> نادرست: دامنهٔ ${L('x² − ۱')} برابر ℝ و برد آن ${L('[−۱، +∞)')} است.<br><b>ب)</b> نادرست: دامنهٔ ${L('|x| − ۱/۳')} برابر ℝ است ولی بردش ${L('[−۱/۳، +∞)')} است، نه ${L('(۲، +∞)')}.<br><b>پ)</b> درست: تابع ثابت برای هر عدد حقیقی تعریف می‌شود.<br><b>ت)</b> نادرست: ${L('f(۱) = ۳')} ولی ${L('f(۲)/۲ = ۵/۲')}.`],
+['تمرین ۴ — حجم تانکر','استوانه به ارتفاع ۳۰ متر و دو نیم‌کره به شعاع r در دو انتها.',`حجم استوانه: ${L('π r² × ۳۰')}؛ دو نیم‌کره یک کره می‌سازند: ${L('(۴/۳)π r³')}<br>${L('V(r) = ۳۰π r² + (۴/۳)π r³')}`],
+['تمرین ۵ — تطبیق نمودار و ضابطه','دوازده تابع و دوازده نمودار.',`<b>الف)</b> ${L('y = x² − ۳')}: سهمی رو به بالا با رأس (۰،−۳). دامنه ℝ، برد ${L('[−۳، +∞)')}<br><b>ب)</b> ${L('y = −x² + ۲')}: سهمی رو به پایین با رأس (۰،۲). ℝ و ${L('(−∞، ۲]')}<br><b>پ)</b> ${L('y = |x|')}: حرف V با رأس مبدأ. ℝ و ${L('[۰، +∞)')}<br><b>ت)</b> ${L('y = −|x|')}: V وارونه با رأس مبدأ. ℝ و ${L('(−∞، ۰]')}<br><b>ث)</b> ${L('y = (x+۱)²')}: سهمی رو به بالا با رأس (−۱،۰). ℝ و ${L('[۰، +∞)')}<br><b>ج)</b> ${L('y = |x| − ۱/۲')}: V با رأس (۰،−۱/۲). ℝ و ${L('[−۱/۲، +∞)')}<br><b>چ)</b> ${L('y = |x − ۲|')}: V با رأس (۲،۰). ℝ و ${L('[۰، +∞)')}<br><b>ح)</b> ${L('y = −(x+۲)²')}: سهمی رو به پایین با رأس (−۲،۰). ℝ و ${L('(−∞، ۰]')}<br><b>خ)</b> ${L('y = −|x| − ۲')}: V وارونه با رأس (۰،−۲). ℝ و ${L('(−∞، −۲]')}<br><b>د)</b> ${L('y = (x−۲)² + ۳')}: سهمی رو به بالا با رأس (۲،۳). ℝ و ${L('[۳، +∞)')}<br><b>ذ)</b> ${L('y = |x| − ۲')}: V با رأس (۰،−۲). ℝ و ${L('[−۲، +∞)')}<br><b>ر)</b> ${L('y = (x + ۱/۲)² − ۳')}: سهمی رو به بالا با رأس (−۱/۲،−۳). ℝ و ${L('[−۳، +∞)')}`]]]
+];
+SOLPEND[4]=[];
+
+SOL[5]=[
+['درس اول: شمارش',[
+['تمرین ۱ — رمز دستگاه','ارقام ۰ تا ۹ (۱۰ رقم) و الفبای فارسی ۳۲ حرف.',`<b>الف)</b> یک گزینه: عدد <u>یا</u> حرف ⇒ اصل جمع: ${L('۱۰ + ۳۲ = ۴۲')}<br><b>ب)</b> دو گزینه، اول عدد و دوم حرف ⇒ اصل ضرب: ${L('۱۰ × ۳۲ = ۳۲۰')}<br><b>پ)</b> یکی عدد و یکی حرف، به هر ترتیب ⇒ ضرب و جمع: ${L('۱۰×۳۲ + ۳۲×۱۰ = ۶۴۰')}<br><b>ت)</b> هر دو عددی <u>یا</u> هر دو حرف انگلیسی (۲۶ حرف): ${L('۱۰×۱۰ + ۲۶×۲۶ = ۱۰۰ + ۶۷۶ = ۷۷۶')}<br><b>ث)</b> دو عدد غیرتکراری و دو حرف انگلیسی غیرتکراری: ${L('۱۰×۹×۲۶×۲۵ = ۵۸۵۰۰')}`],
+['تمرین ۲ — شهرک','۵ بلوار؛ هر بلوار ۸ تا ۱۰ خیابان؛ هر خیابان ۱۰ تا ۱۲ کوچه؛ هر کوچه ۲۰ تا ۳۰ کارخانه.',`حداقل: ${L('۵×۸×۱۰×۲۰ = ۸۰۰۰')} کارخانه<br>حداکثر: ${L('۵×۱۰×۱۲×۳۰ = ۱۸۰۰۰')} کارخانه`],
+['تمرین ۳ — رنگ‌آمیزی رأس‌های مثلث','دو رنگ قرمز و آبی، سپس سه رنگ.',`<b>الف)</b> هر رأس ۲ حالت: ${L('۲×۲×۲ = ۸')}<br><b>ب)</b> در مثلث هر دو رأس به هم وصل‌اند، پس باید هر سه رنگ متفاوت باشند؛ با دو رنگ ممکن نیست: ${L('۰')} حالت.<br><b>پ)</b> با سه رنگ: (الف) ${L('۳³ = ۲۷')}؛ (ب) ${L('۳×۲×۱ = ۶')}`],
+['تمرین ۴ — شمارهٔ ماشین','دو رقم مجموعهٔ A={۱۱، ۲۲، ...، ۹۹}، بقیهٔ ارقام از B={۱..۹}، یک حرف از C (۱۳ حرف).',`پلاک شامل: یک عدد دو رقمی از A (۹ حالت)، پنج رقم از B (${L('۹⁵')} حالت) و یک حرف از C (۱۳ حالت).<br>${L('۹ × ۹⁵ × ۱۳ = ۹⁶ × ۱۳ = ۵۳۱۴۴۱ × ۱۳ = ۶٬۹۰۸٬۷۳۳')} ماشین.`],
+['تمرین ۵ — خودرو','۵ مدل، ۱۰ رنگ، ۳ حجم موتور، ۲ نوع دنده.',`<b>الف)</b> ${L('۵×۱۰×۳×۲ = ۳۰۰')}<br><b>ب)</b> رنگ مشکی: ${L('۵×۱×۳×۲ = ۳۰')}<br><b>پ)</b> مشکی و اتوماتیک: ${L('۵×۱×۳×۱ = ۱۵')}`]]],
+['درس دوم: جایگشت',[
+['تمرین ۱ — لیگ فوتبال','۱۸ تیم؛ تیم‌های اول تا سوم.',`ترتیب مهم است: ${L('۱۸ × ۱۷ × ۱۶ = ۴۸۹۶')} حالت.`],
+['تمرین ۲ — کتاب‌ها','سه کتاب از بین n کتاب انتخاب و در قفسه چیده می‌شود؛ ۲۱۰ حالت.',`${L('n(n−۱)(n−۲) = ۲۱۰')} و ${L('۲۱۰ = ۷×۶×۵')} پس ${L('n = ۷')} کتاب.`],
+['تمرین ۳ — درست یا نادرست','شش تساوی.',`<b>درست:</b> ${L('۶! = ۶ × ۵!')}<br><b>نادرست:</b> ${L('۶! = ۳! + ۳!')} (۷۲۰ ≠ ۱۲)؛ ${L('۸! = ۴! × ۲!')} (۴۰۳۲۰ ≠ ۴۸)؛ ${L('(۳!)² = ۹!')} (۳۶ ≠ ۳۶۲۸۸۰)؛ ${L('۲ × ۳! = ۶!')} (۱۲ ≠ ۷۲۰)؛ ${L('۴! = ۸!/۲!')} (۲۴ ≠ ۲۰۱۶۰)`],
+['تمرین ۴ — ماشین حساب','۲۰ کلید؛ سه کلید با ترتیب مشخص؛ هر سه کلید ۲ ثانیه.',`حالت‌ها: ${L('۲۰×۱۹×۱۸ = ۶۸۴۰')}. در بدترین حالت همهٔ آن‌ها امتحان می‌شود: ${L('۶۸۴۰ × ۲ = ۱۳۶۸۰')} ثانیه = ۲۲۸ دقیقه = ۳ ساعت و ۴۸ دقیقه.`],
+['تمرین ۵ — حروف «گل پیرا»','شش حرف متمایز: گ، ل، پ، ی، ر، ا.',`<b>الف)</b> ۶ حرفی: ${L('۶! = ۷۲۰')}؛ با «گل» شروع شود: ${L('۴! = ۲۴')}<br><b>ب)</b> ۴ حرفی: ${L('۶×۵×۴×۳ = ۳۶۰')}<br><b>پ)</b> ۶ حرفی با «پ» و «ر» کنار هم: ${L('۵! × ۲! = ۲۴۰')}<br><b>ت)</b> ۴ حرفی با «پ» و «ر» کنار هم: ۳ جای ممکن برای بستهٔ دوحرفی، ۲ ترتیب درون بسته، و ${L('۴×۳')} حالت برای دو جای دیگر: ${L('۳×۲×۱۲ = ۷۲')}<br><b>ث)</b> ۵ حرفی که «پ، ی، ر، ا» (به هر ترتیب) کنار هم‌اند: حرف پنجم یکی از «گ» یا «ل» است (۲ حالت)، ترتیب درون بستهٔ چهارحرفی ${L('۴!')} و جای بسته در کنار آن حرف ${L('۲!')}: ${L('۲ × ۴! × ۲! = ۹۶')}`]]],
+['درس سوم: ترکیب',[
+['تمرین ۱ — آجیل','۷ نوع تنقلات؛ حداقل ۵ نوع در آجیل.',`${L('C(۷،۵) + C(۷،۶) + C(۷،۷) = ۲۱ + ۷ + ۱ = ۲۹')} نوع آجیل.`],
+['تمرین ۲ — جلسهٔ ۵ نفره','۱ رئیس، ۳ معاون، ۲ حسابدار، ۶ کارشناس اداری، ۳ کارگزینی، ۳ کارشناس حقوقی. (فرض: «دقیقاً یک» یعنی یک نفر از آن گروه و بقیه از گروه‌های دیگر.)',`<b>الف)</b> رئیس، یک کارشناس حقوقی (${L('C(۳،۱) = ۳')})، و ۳ نفر از ۱۴ نفر دیگر: ${L('۳ × C(۱۴،۳) = ۳ × ۳۶۴ = ۱۰۹۲')}<br><b>ب)</b> رئیس، یک معاون (۳)، یک کارشناس حقوقی (۳) و ۲ نفر از ۱۱ نفر دیگر: ${L('۳ × ۳ × C(۱۱،۲) = ۹ × ۵۵ = ۴۹۵')}<br><b>پ)</b> رئیس، یک معاون (۳)، یک حسابدار (۲)، یک کارشناس حقوقی (۳) و یک نفر از ۹ نفر دیگر: ${L('۳×۲×۳×۹ = ۱۶۲')}`],
+['تمرین ۳ — داوطلبان','انتخاب ۲ نفر به ۲۸ روش.',`${L('C(n، ۲) = n(n−۱)/۲ = ۲۸')} ⇒ ${L('n(n−۱) = ۵۶ = ۸×۷')} ⇒ ${L('n = ۸')} داوطلب.`],
+['تمرین ۴ — دستهٔ گل','۱۰ نوع گل؛ دسته‌ها ۳ تا ۵ شاخهٔ متمایز.',`${L('C(۱۰،۳) + C(۱۰،۴) + C(۱۰،۵) = ۱۲۰ + ۲۱۰ + ۲۵۲ = ۵۸۲')} دسته.`],
+['تمرین ۵ — رنگ‌ها','۴ رنگ اصلی؛ ترکیب دو یا چند رنگ متمایز یک رنگ جدید می‌دهد.',`رنگ‌های جدید: ${L('C(۴،۲) + C(۴،۳) + C(۴،۴) = ۶ + ۴ + ۱ = ۱۱')}. با ۴ رنگ اصلی، در کل ${L('۴ + ۱۱ = ۱۵')} رنگ.<br>دلیل بیشتر بودن رنگ‌ها در کارهای هنری: نقاش می‌تواند رنگ‌ها را با <b>مقدارها و نسبت‌های مختلف</b> مخلوط کند؛ مثلاً قرمز و آبی با نسبت‌های متفاوت رنگ‌های بی‌شمار می‌دهند. ما فقط «کدام رنگ‌ها» را شمردیم، نه «چه مقدار».`],
+['تمرین ۶ — مثلث روی دایره','۷ نقطه روی یک دایره.',`هر سه نقطه یک مثلث می‌سازد: ${L('C(۷،۳) = ۳۵')}`],
+['تمرین ۷ — آشپز و ادویه','۱۰ ادویه؛ هر طعم با ۳ ادویه ساخته می‌شود.',`<b>الف)</b> ${L('C(۱۰،۳) = ۱۲۰')}<br><b>ب)</b> دو ادویهٔ ناسازگار: حالت‌هایی که هر دو را دارند ${L('C(۸،۱) = ۸')} تاست. ${L('۱۲۰ − ۸ = ۱۱۲')}<br><b>پ)</b> سه ادویه‌ای که هر سه با هم نباید باشند: فقط یک انتخاب بد وجود دارد: ${L('۱۲۰ − ۱ = ۱۱۹')}<br><b>ت)</b> دو دستهٔ ۵تایی که بین دسته‌ها ناسازگاری است؛ هر ترکیب باید فقط از یک دسته باشد: ${L('C(۵،۳) + C(۵،۳) = ۱۰ + ۱۰ = ۲۰')}`],
+['تمرین ۸ — طرح مسئله','مسئله‌ای بساز که جواب آن این باشد.',`<b>الف)</b> ${L('C(۵،۳) × C(۶،۲) = ۱۰ × ۱۵ = ۱۵۰')}: «از ۵ دانش‌آموز پایهٔ دهم ۳ نفر و از ۶ دانش‌آموز پایهٔ یازدهم ۲ نفر برای یک تیم انتخاب می‌کنیم. تیم چند حالت دارد؟» (هر دو کار باید انجام شود؛ ضرب)<br><b>ب)</b> ${L('C(۵،۳) + C(۶،۲) = ۱۰ + ۱۵ = ۲۵')}: «یا ۳ نفر از ۵ دانش‌آموز پایهٔ دهم یا ۲ نفر از ۶ دانش‌آموز پایهٔ یازدهم را برای نمایندگی انتخاب می‌کنیم (فقط یکی از دو کار). چند حالت؟» (جمع)`]]]
+];
+SOLPEND[5]=[];
+
+SOL[6]=[
+['درس اول: اندازه‌گیری شانس و احتمال',[
+['تمرین ۱ — کارت‌های زوج','اعداد طبیعی و زوج کوچک‌تر از ۱۱ روی کارت‌ها نوشته شده‌اند.',`<b>الف)</b> ${L('S = {۲، ۴، ۶، ۸، ۱۰}')}<br><b>ب)</b> هر زیرمجموعهٔ S یک پیشامد است: ${L('۲⁵ = ۳۲')} پیشامد.<br><b>پ)</b> «بر ۴ بخش‌پذیر» ⇒ ${L('A = {۴، ۸}')}`],
+['تمرین ۲ — پیشامدها با نمودار ون','',`<b>الف)</b> A و C رخ دهند ولی B نه: ناحیهٔ ${L('A ∩ C ∩ B′')} (قسمتی از اشتراک A و C که بیرون B است).<br><b>ب)</b> فقط B: ${L('B ∩ A′ ∩ C′')} (بخشی از B که با A و C اشتراک ندارد).<br><b>پ)</b> B رخ دهد و C نه: ${L('B ∩ C′')} (همهٔ B جز اشتراکش با C).`],
+['تمرین ۳ — کارت‌های ۱ تا ۸','',`<b>الف)</b> ${L('S = {۱، ۲، ...، ۸}')} و ${L('A = {۲، ۴، ۶، ۸}')}<br><b>ب)</b> ${L('B = {۲، ۳، ۵، ۷}')} (اعداد اول)<br><b>پ)</b> ${L('C = {۳، ۴، ۵، ۶، ۷، ۸}')}`],
+['تمرین ۴ — سه فرزند','',`با «د» برای دختر و «پ» برای پسر (به ترتیب تولد): ${L('S = {پپپ، پپد، پدپ، دپپ، پدد، دپد، ددپ، ددد}')} (۸ حالت).<br>«حداقل یکی دختر» همهٔ حالت‌ها به‌جز «پپپ» است: ۷ حالت.`],
+['تمرین ۵ — سکه و تاس','اگر پشت بیاید یک تاس و اگر رو بیاید دو سکهٔ دیگر.',`<b>الف)</b> (ر: رو، پ: پشت) ${L('S = {پ۱، پ۲، پ۳، پ۴، پ۵، پ۶، ررر، ررپ، رپر، رپپ}')} (۱۰ حالت).<br><b>ب)</b> «تاس زوج بیاید»: ${L('{پ۲، پ۴، پ۶}')}<br><b>پ)</b> «حداقل ۲ سکه رو بیاید»: ${L('{ررر، ررپ، رپر}')}`],
+['تمرین ۶ — تیم تنیس','۳ دانش‌آموز ریاضی و ۲ تجربی؛ انتخاب ۲ نفر.',`کل حالت‌ها: ${L('C(۵،۲) = ۱۰')}<br><b>الف)</b> هر دو ریاضی: ${L('C(۳،۲)/۱۰ = ۳/۱۰')}<br><b>ب)</b> هم‌رشته: ${L('(C(۳،۲) + C(۲،۲))/۱۰ = ۴/۱۰ = ۲/۵')}<br><b>پ)</b> یکی ریاضی و یکی تجربی: ${L('۳×۲/۱۰ = ۶/۱۰ = ۳/۵')}`],
+['تمرین ۷ — کارت اعتباری','P(A)=۰٫۳۴، P(B)=۰٫۶۲ و هر دو ۰٫۱۵.',`${L('P(A∪B) = P(A) + P(B) − P(A∩B) = ۰٫۳۴ + ۰٫۶۲ − ۰٫۱۵ = ۰٫۸۱')} یعنی ۸۱٪.`],
+['تمرین ۸ — دو برادر','۷ نفر در یک ردیف.',`کل حالت‌ها ${L('۷!')}.<br><b>الف)</b> برادران کنار هم: ${L('۶! × ۲!')}؛ احتمال کنار هم بودن ${L('۲×۶!/۷! = ۲/۷')}. پس نکنار: ${L('۱ − ۲/۷ = ۵/۷')}<br><b>ب)</b> یکی در ابتدا و دیگری در انتها: ${L('۲ × ۵!')} حالت؛ ${L('۲×۱۲۰/۵۰۴۰ = ۱/۲۱')}`],
+['تمرین ۹ — اثبات P(A) ≤ P(B)','A ⊆ B.',`${L('B = A ∪ (B − A)')} و این دو جدا از هم‌اند؛ پس ${L('P(B) = P(A) + P(B − A)')}. چون ${L('P(B − A) ≥ ۰')} است، ${L('P(B) ≥ P(A)')}. ∎`]]],
+['درس دوم: آمار توصیفی (جامعه و نمونه)',[
+['تمرین ۱ — کارخانه','تعداد کل ۱۰۰۰۰ قطعه و نمونهٔ ۱۰۰ تایی.',`ویژگی مورد بررسی: کیفیت (سالم یا معیوب بودن) قطعه؛ جامعه: همهٔ قطعات تولیدشدهٔ کارخانه؛ اندازهٔ جامعه: ${L('۱۰۰۰۰')}؛ اندازهٔ نمونه: ${L('۱۰۰')}.`],
+['تمرین ۲ — درست یا نادرست','',`<b>الف)</b> «اندازهٔ جامعه کمتر از اندازهٔ نمونه است»: نادرست، چون نمونه زیرمجموعهٔ جامعه است.<br><b>ب)</b> «اعضای جامعه دقیقاً همان اعضای نمونه‌اند»: نادرست (فقط در سرشماری برابرند).<br><b>پ)</b> «نمونه زیرمجموعه‌ای از جامعه است»: درست.`],
+['تمرین ۳ — صف صبحگاهی','',`جامعه: همهٔ دانش‌آموزان آن مدرسه؛ اعضا: هر دانش‌آموز مدرسه. دو نمونهٔ دلخواه: ۱) دانش‌آموزان یک صف (یک کلاس)، ۲) ۲۰ دانش‌آموز که تصادفی از بین همهٔ صف‌ها انتخاب شوند.`]]],
+['درس سوم: متغیر و انواع آن',[
+['تمرین ۱ — اسمی یا ترتیبی','',`<b>الف)</b> مراحل رشد انسان: ترتیبی<br><b>ب)</b> نژاد: اسمی<br><b>پ)</b> رنگ مو: اسمی<br><b>ت)</b> کیفیت هلو (درجه ۱، ۲، ۳): ترتیبی`],
+['تمرین ۲ — دسته‌بندی متغیرها','',`۱) میزان بارندگی (cm): کمّی پیوسته<br>۲) نوع بارندگی: کیفی اسمی<br>۳) تعداد شهرهای آفتابی: کمّی گسسته<br>۴) دمای هوا: کمّی پیوسته<br>۵) شدت آلودگی (زیاد، متوسط، کم): کیفی ترتیبی<br>۶) وضعیت هوا (آفتابی، ابری، ...): کیفی اسمی<br>۷) شدت بارندگی (زیاد، متوسط، کم): کیفی ترتیبی`],
+['تمرین ۳ — جدول متغیرهای دانش‌آموز','',`سن: کمّی، پیوسته (نمونهٔ کتاب)<br>نمرهٔ ریاضی نهم: کمّی، پیوسته<br>جنسیت: کیفی، اسمی<br>قد: کمّی، پیوسته<br>وزن: کمّی، پیوسته<br>میزان هوش: کیفی، ترتیبی (نمونهٔ کتاب)<br>میزان رضایت: کیفی، ترتیبی<br>شاخص توده بدن: کمّی، پیوسته`],
+['تمرین ۴ — شاخص توده بدن','وزن ۹۵ کیلوگرم و قد ۱۶۰ سانتی‌متر.',`<b>الف)</b> ${L('BMI = وزن / (قد بر حسب متر)² = ۹۵ / (۱٫۶)² = ۹۵/۲٫۵۶ ≈ ۳۷٫۱')}<br><b>ب)</b> شاخص توده بدن یک متغیر کمّی پیوسته است.`],
+['تمرین ۵ — جدول و شکل','سبز=۳، سفید=۲، قرمز=۱.',`ردیف بالا همه ۳ (سبز)، ردیف وسط همه ۲ (سفید) و ردیف پایین همه ۱ (قرمز) است. جدول: ${L('۳ ۳ ۳ / ۲ ۲ ۲ / ۱ ۱ ۱')}. این شکل <b>پرچم ایران</b> است.`],
+['تمرین ۶ — جامعه و نمونه','تعریف و مثال.',`<b>جامعه:</b> مجموعهٔ همهٔ اعضایی که دربارهٔ آن‌ها تحقیق می‌کنیم. مثال: همهٔ دانش‌آموزان یک دبیرستان.<br><b>نمونه:</b> زیرمجموعه‌ای از جامعه که برای بررسی انتخاب می‌شود. مثال: ۵۰ دانش‌آموزی که به‌تصادف از همان دبیرستان انتخاب شوند.`],
+['تمرین ۷ — شکل ۲۰ عضوی','نمونه با خط سبز مشخص شده است.',`<b>الف)</b> اندازهٔ جامعه ${L('۲۰')} است.<br><b>ب)</b> اندازهٔ نمونه ${L('۵')} است.<br><b>پ)</b> اعضای نمونه: ${L('۴، ۹، ۱۰، ۱۳، ۱۴')}`]]]
+];
+SOLPEND[6]=[];
+selectChapter=function(i){document.querySelectorAll('[data-s]').forEach(b=>b.classList.toggle('selected',+b.dataset.s===i));const d=SOL[i];$('#solutionPanel').innerHTML=`<h3>تمرین‌های فصل ${P(i+1)}: ${chapters[i][0]}</h3>`+(d?`<div class="sol">${d.map(l=>`<h4>${l[0]}</h4>`+l[1].map(x=>`<details><summary>${x[0]}</summary><div class="body"><i>${x[1]}</i><br>${x[2]}</div></details>`).join('')).join('')}</div><div class="notice">صورت سؤال‌ها خلاصه شده است؛ برای متن کامل به کتاب درسی نگاه کن.${SOLPEND[i]&&SOLPEND[i].length?' این بخش‌ها هنوز حل نشده‌اند: '+SOLPEND[i].join('؛ ')+'.':''}</div>`:`<p>برای این فصل متن کتاب به دست من نرسید؛ ابتدا باید صفحه‌های آن را بخوانم تا حل را اضافه کنم.</p><div class="empty-state">هنوز وارد نشده است.</div>`)};
+selectChapter(0);
+</script>
+</body></html>
